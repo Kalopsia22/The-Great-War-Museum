@@ -1,0 +1,6 @@
+{
+  "name": "The Great War Museum",
+  "description": "An immersive digital museum, interactive historical atlas, and verified research archive of the World Wars (1914–1945).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1118 @@
+import type { BattleRecord } from './types';
+
+export const BATTLES: BattleRecord[] = [
+  {
+    id: 'battle-verdun',
+    title: 'The Battle of Verdun',
+    subtitle: 'Ten Months of Attrition on the Meuse Salient',
+    period: 'ww1',
+    dateRange: '21 February – 18 December 1916',
+    startYear: 1916,
+    endYear: 1916,
+    theatre: 'Western Front',
+    locationName: 'Verdun-sur-Meuse, Lorraine, France',
+    coordinates: [5.3844, 49.1599],
+    heroImageKey: 'ww1WesternFront',
+    overview:
+      'The longest single battle of the First World War, fought across the fortified hills north of Verdun-sur-Meuse. Conceived by German Chief of Staff Erich von Falkenhayn to exhaust French reserves, the ten-month struggle became a defining emblem of industrialised attrition and national endurance.',
+    strategicContext:
+      'By early 1916, the Western Front had solidified into continuous trench systems from the North Sea to Switzerland. Falkenhayn judged that France would commit every available division to defend the historic fortress ring of Verdun, allowing concentrated German heavy artillery to inflict unsustainable losses.',
+    participatingNations: ['French Third Republic', 'German Empire'],
+    formations: ['French Second Army (Noria rotation system)', 'German Fifth Army'],
+    commanders: [
+      { name: 'Philippe Pétain', affiliation: 'France', personId: 'person-petain' },
+      { name: 'Robert Nivelle', affiliation: 'France' },
+      { name: 'Erich von Falkenhayn', affiliation: 'German Empire' },
+      { name: 'Crown Prince Wilhelm', affiliation: 'German Empire' },
+    ],
+    militaryStrategy:
+      'Germany opened with a nine-hour bombardment from over 1,200 guns along a narrow eight-mile front (Operation Gericht). France countered through logistics along the Voie Sacrée—a single narrow road moving over 3,000 trucks daily—and rotated roughly three-quarters of the French infantry through the sector to prevent collapse.',
+    weaponsAndTechIds: ['tech-artillery-barrage', 'tech-infantry-rifles', 'tech-field-radio'],
+    phases: [
+      {
+        phaseNumber: 1,
+        dateRange: '21–26 February 1916',
+        title: 'Opening Bombardment & Fall of Fort Douaumont',
+        description: 'German Fifth Army storm troops advance behind concentrated heavy howitzer fire, capturing the under-garrisoned Fort Douaumont on 25 February.',
+        mapFocus: [5.4388, 49.2166],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 2,
+        dateRange: 'March – June 1916',
+        title: 'Le Mort-Homme, Côte 304 & Fort Vaux',
+        description: 'Fighting expands to the west bank of the Meuse. Fort Vaux surrenders on 7 June after its garrison exhausts water supplies during close-quarters subterranean defence.',
+        mapFocus: [5.31, 49.23],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 3,
+        dateRange: 'July – December 1916',
+        title: 'Allied Diversion on the Somme & French Counter-Offensives',
+        description: 'With German artillery diverted to the Somme and the Eastern Front Brusilov Offensive, French forces using creeping barrages recapture Fort Douaumont (24 October) and Fort Vaux (2 November).',
+        mapFocus: [5.42, 49.21],
+        certainty: 'documented',
+      },
+    ],
+    humanImpact:
+      'Nine French villages within the Zone Rouge (including Fleury-devant-Douaumont) were completely obliterated and never rebuilt. Millions of unexploded shells rendered soil toxic for generations; soldiers endured ceaseless shellfire, thirst, and psychological trauma.',
+    outcomes:
+      'By 18 December 1916, French forces had regained nearly all lost ground. Neither belligerent achieved a strategic breakthrough, though the battle deeply strained both armies and helped precipitate Falkenhayn’s dismissal in August 1916.',
+    casualties: {
+      summary: 'Approximately 700,000–755,000 total casualties (killed, wounded, and missing combined), including roughly 300,000 dead across both French and German forces.',
+      definitionNote: 'Estimates vary across French and German archival reckonings depending on inclusion of late-December actions and lightly wounded personnel returned to duty.',
+      sourceId: 'src-iwm',
+    },
+    historiographicalNote:
+      'Historians continue to debate whether Falkenhayn’s famous "Christmas Memorandum" describing a pure strategy of bleeding France white was drafted in December 1915 or reconstructed retrospectively after the offensive failed to capture Verdun quickly.',
+    relatedEventIds: ['ev-verdun-1916', 'ev-somme-1916'],
+    relatedDocumentIds: ['doc-trench-correspondence'],
+    relatedBattleIds: ['battle-somme', 'battle-passchendaele'],
+    sourceIds: ['src-iwm', 'src-bundesarchiv', 'src-europeana'],
+  },
+  {
+    id: 'battle-somme',
+    title: 'The Battle of the Somme',
+    subtitle: 'Joint Anglo-French Offensive Across Picardy',
+    period: 'ww1',
+    dateRange: '1 July – 18 November 1916',
+    startYear: 1916,
+    endYear: 1916,
+    theatre: 'Western Front',
+    locationName: 'River Somme, Picardy, France',
+    coordinates: [2.697, 50.015],
+    heroImageKey: 'ww1WesternFront',
+    overview:
+      'Launched to relieve German pressure on Verdun and wear down German reserves on the Western Front, the Somme became one of the costliest offensives in human history and marked the first battlefield deployment of armoured tanks.',
+    strategicContext:
+      'Agreed at the Chantilly Conference (December 1915) as a coordinated Allied offensive across multiple fronts, the Somme shifted from a predominantly French-led stroke to a predominantly British Empire effort after Verdun absorbed French divisions.',
+    participatingNations: ['British Empire (UK, Canada, Australia, New Zealand, South Africa, Newfoundland)', 'French Third Republic', 'German Empire'],
+    formations: ['British Fourth & Reserve Armies', 'French Sixth Army', 'German Second & First Armies'],
+    commanders: [
+      { name: 'Douglas Haig', affiliation: 'British Empire', personId: 'person-haig' },
+      { name: 'Henry Rawlinson', affiliation: 'British Empire' },
+      { name: 'Ferdinand Foch', affiliation: 'France', personId: 'person-foch' },
+      { name: 'Fritz von Below', affiliation: 'German Empire' },
+    ],
+    militaryStrategy:
+      'A seven-day preliminary bombardment fired over 1.5 million shells, yet deep chalk dugouts sheltered German machine-gun teams and many shrapnel shells failed to cut barbed wire. Later phases introduced more precise creeping barrages and, on 15 September at Flers-Courcelette, the Mark I tank.',
+    weaponsAndTechIds: ['tech-tanks', 'tech-artillery-barrage', 'tech-infantry-rifles'],
+    phases: [
+      {
+        phaseNumber: 1,
+        dateRange: '1 July 1916',
+        title: 'The First Day on the Somme',
+        description: 'British forces suffer 57,470 casualties—including 19,240 killed—in a single day, while French forces south of the Somme achieve initial objectives with heavier artillery support.',
+        mapFocus: [2.68, 50.05],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 2,
+        dateRange: '14 July – 14 September 1916',
+        title: 'Bazentin Ridge, Pozières & Delville Wood',
+        description: 'Grinding positional fighting for high ground involving British, Australian, South African, and French formations against entrenched German counter-attacks.',
+        mapFocus: [2.74, 50.03],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 3,
+        dateRange: '15 September – 18 November 1916',
+        title: 'Flers-Courcelette, Thiepval & Autumn Mud',
+        description: 'Debut of Mark I tanks alongside Canadian and New Zealand divisions; torrential autumn rains turn chalk craters into impassable mud before operations halt near the Ancre.',
+        mapFocus: [2.82, 50.06],
+        certainty: 'documented',
+      },
+    ],
+    humanImpact:
+      'Volunteers from British "Pals Battalions" and Dominion communities suffered catastrophic local losses—entire towns and villages in Britain, Newfoundland, and Australia received death telegrams simultaneously.',
+    outcomes:
+      'Allied forces advanced roughly six miles at its deepest point. Although failing to achieve a clean breakthrough, the campaign relieved Verdun, inflicted severe losses on veteran German infantry, and accelerated tactical evolution toward combined-arms doctrine.',
+    casualties: {
+      summary: 'Over 1,000,000 combined casualties: approximately 420,000 British Empire, 200,000 French, and 435,000–500,000 German casualties (killed, wounded, and missing).',
+      definitionNote: 'German casualty statistics remain debated due to differing medical-reporting definitions (slight wounds treated at regimental aid posts were often excluded from German ten-day lists).',
+      sourceId: 'src-iwm',
+    },
+    historiographicalNote:
+      'Modern scholarship balances the tragedy of 1 July against the operational learning curve that developed between July and November 1916, noting that the British Expeditionary Force was a rapidly expanded citizen army learning continental warfare under fire.',
+    relatedEventIds: ['ev-somme-1916', 'ev-verdun-1916'],
+    relatedDocumentIds: ['doc-trench-correspondence'],
+    relatedBattleIds: ['battle-verdun', 'battle-passchendaele', 'battle-hundred-days'],
+    sourceIds: ['src-iwm', 'src-tna', 'src-awm', 'src-cwm'],
+  },
+  {
+    id: 'battle-gallipoli',
+    title: 'The Gallipoli Campaign',
+    subtitle: 'Amphibious & Naval Struggle for the Dardanelles',
+    period: 'ww1',
+    dateRange: '19 February 1915 – 9 January 1916',
+    startYear: 1915,
+    endYear: 1915,
+    theatre: 'Gallipoli & Middle East',
+    locationName: 'Gallipoli Peninsula, Ottoman Empire (modern Türkiye)',
+    coordinates: [26.355, 40.232],
+    heroImageKey: 'ww1WesternFront',
+    overview:
+      'An Allied naval and amphibious campaign aimed at forcing the Dardanelles Strait, knocking the Ottoman Empire out of the war, and opening a year-round maritime supply route to Imperial Russia. Determined Ottoman defence turned the steep ridges into a gruelling stalemate.',
+    strategicContext:
+      'Faced with deadlock in France and Russia’s appeal for relief in the Caucasus, Britain and France attempted first a naval passage (repulsed by mines and shore batteries on 18 March 1915) and then amphibious landings on 25 April.',
+    participatingNations: ['Ottoman Empire (with German advisers)', 'British Empire (UK, Australia, New Zealand, India, Newfoundland)', 'French Third Republic'],
+    formations: ['Ottoman Fifth Army (including 19th Division)', 'Mediterranean Expeditionary Force (ANZAC, 29th Division, Corps Expéditionnaire d’Orient)'],
+    commanders: [
+      { name: 'Otto Liman von Sanders', affiliation: 'Ottoman / German' },
+      { name: 'Mustafa Kemal', affiliation: 'Ottoman Empire' },
+      { name: 'Ian Hamilton', affiliation: 'British Empire' },
+    ],
+    militaryStrategy:
+      'Allied forces landed at Cape Helles, Anzac Cove, and later Suvla Bay under punishing flanking fire from commanding hills. Ottoman commanders, notably Mustafa Kemal on Chunuk Bair and Sari Bair, rapidly contained every bridgehead.',
+    weaponsAndTechIds: ['tech-infantry-rifles', 'tech-submarines-naval', 'tech-medical-xray'],
+    phases: [
+      {
+        phaseNumber: 1,
+        dateRange: '19 February – 18 March 1915',
+        title: 'Naval Assault on the Narrows',
+        description: 'Anglo-French battleship flotilla suffers the loss of three capital ships to undetected Ottoman minefields laid by the minelayer Nusret.',
+        mapFocus: [26.38, 40.12],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 2,
+        dateRange: '25 April – August 1915',
+        title: 'Landings at Helles, Anzac Cove & Suvla Bay',
+        description: 'Amphibious troops establish narrow footholds beneath sheer cliffs; August offensives at Lone Pine, The Nek, and Chunuk Bair fail to break Ottoman high-ground control.',
+        mapFocus: [26.28, 40.24],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 3,
+        dateRange: 'December 1915 – 9 January 1916',
+        title: 'Allied Evacuation',
+        description: 'Through meticulous deception, Allied forces evacuate over 140,000 troops from Suvla, Anzac, and Helles with virtually no casualties during withdrawal.',
+        mapFocus: [26.18, 40.05],
+        certainty: 'documented',
+      },
+    ],
+    humanImpact:
+      'Extreme summer heat, dysentery, flies, and winter blizzards afflicted troops on both sides. The campaign became foundational to national memory in Australia, New Zealand, and modern Türkiye.',
+    outcomes:
+      'A decisive defensive victory for the Ottoman Empire, prolonging the isolation of Russia and prompting political repercussions in London, including Winston Churchill’s resignation from the Admiralty.',
+    casualties: {
+      summary: 'Approximately 250,000 Ottoman casualties (around 86,000 dead including disease) and roughly 250,000 Allied casualties (including ~44,000 dead across British, French, Australian, New Zealand, and Indian troops).',
+      definitionNote: 'Includes combat deaths, wounds, and extensive evacuations for enteric fever and dysentery.',
+      sourceId: 'src-awm',
+    },
+    historiographicalNote:
+      'Historians emphasize that the campaign’s failure resulted from combined intelligence gaps, inadequate amphibious doctrine, and the exceptional resilience of Ottoman infantry defending their homeland.',
+    relatedEventIds: ['ev-gallipoli-1915'],
+    relatedDocumentIds: ['doc-trench-correspondence'],
+    relatedBattleIds: ['battle-somme', 'battle-tannenberg'],
+    sourceIds: ['src-awm', 'src-iwm', 'src-tna'],
+  },
+  {
+    id: 'battle-tannenberg',
+    title: 'The Battle of Tannenberg',
+    subtitle: 'Encirclement in East Prussia',
+    period: 'ww1',
+    dateRange: '26 – 30 August 1914',
+    startYear: 1914,
+    endYear: 1914,
+    theatre: 'Eastern Front',
+    locationName: 'Allenstein / Olsztyn region, East Prussia (modern Poland)',
+    coordinates: [20.13, 53.49],
+    heroImageKey: 'ww1WesternFront',
+    overview:
+      'An opening-month clash on the Eastern Front in which the German Eighth Army exploited railway mobility and intercepted unencrypted Russian radio transmissions to encircle and destroy the Russian Second Army.',
+    strategicContext:
+      'Honouring its alliance commitment to relieve pressure on France during the German invasion of Belgium, Russia launched two armies (First and Second) into East Prussia before full logistical mobilisation was complete.',
+    participatingNations: ['German Empire', 'Russian Empire'],
+    formations: ['German Eighth Army', 'Russian Second Army'],
+    commanders: [
+      { name: 'Paul von Hindenburg', affiliation: 'German Empire', personId: 'person-hindenburg' },
+      { name: 'Erich Ludendorff', affiliation: 'German Empire' },
+      { name: 'Alexander Samsonov', affiliation: 'Russian Empire' },
+    ],
+    militaryStrategy:
+      'Leaving only a thin cavalry screen against Rennenkampf’s Russian First Army in the north, German commanders used East Prussia’s dense rail network to concentrate almost their entire Eighth Army around Samsonov’s isolated Second Army.',
+    weaponsAndTechIds: ['tech-field-radio', 'tech-artillery-barrage'],
+    phases: [
+      {
+        phaseNumber: 1,
+        dateRange: '23–26 August 1914',
+        title: 'Rail Redeployment & Flank Contact',
+        description: 'Intercepted clear-text Russian wireless messages confirm Rennenkampf is not advancing southward, emboldening German corps to strike Samsonov’s flanks.',
+        mapFocus: [20.1, 53.55],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 2,
+        dateRange: '27–30 August 1914',
+        title: 'Double Envelopment in the Forests of Frögenau',
+        description: 'German I and XVII Corps close behind the Russian Second Army; cut off from supply and communications, tens of thousands of exhausted Russian soldiers surrender.',
+        mapFocus: [20.4, 53.42],
+        certainty: 'documented',
+      },
+    ],
+    humanImpact:
+      'East Prussian civilians fled westward ahead of the advance, while over 90,000 Russian soldiers entered long years of captivity in German POW camps documented by ICRC tracing rolls.',
+    outcomes:
+      'Although Russia suffered a devastating defeat, the transfer of two German corps from the Western Front prior to Tannenberg contributed to weakening the German right wing before the Battle of the Marne.',
+    casualties: {
+      summary: 'Russian Second Army: roughly 30,000–50,000 killed or wounded and ~92,000 captured. German Eighth Army: approximately 12,000–14,000 killed, wounded, or missing.',
+      definitionNote: 'Exact Russian dead remain difficult to disaggregate due to destroyed regimental records during encirclement.',
+      sourceId: 'src-bundesarchiv',
+    },
+    historiographicalNote:
+      'Named "Tannenberg" by Ludendorff to symbolically evoke the medieval 1410 Battle of Grunwald/Tannenberg, though the main fighting actually occurred closer to Allenstein.',
+    relatedEventIds: ['ev-tannenberg-1914', 'ev-sarajevo-1914'],
+    relatedDocumentIds: ['doc-zimmermann'],
+    relatedBattleIds: ['battle-verdun', 'battle-gallipoli'],
+    sourceIds: ['src-bundesarchiv', 'src-icrc', 'src-iwm'],
+  },
+  {
+    id: 'battle-passchendaele',
+    title: 'Passchendaele (Third Battle of Ypres)',
+    subtitle: 'Flanders Ridge Offensive Under Relentless Rain',
+    period: 'ww1',
+    dateRange: '31 July – 10 November 1917',
+    startYear: 1917,
+    endYear: 1917,
+    theatre: 'Western Front',
+    locationName: 'Ypres Salient, West Flanders, Belgium',
+    coordinates: [3.021, 50.901],
+    heroImageKey: 'ww1WesternFront',
+    overview:
+      'A major British Empire and French offensive around Ypres aiming to capture the Belgian coast’s U-boat bases and relieve strained French forces following the 1917 mutinies. Unprecedented rainfall and shattered drainage systems turned the battlefield into a sea of mud.',
+    strategicContext:
+      'With unrestricted submarine warfare threatening Britain’s food supply and the Russian front faltering, Field Marshal Haig sought to break through the Flanders ridges toward Ostend and Zeebrugge.',
+    participatingNations: ['British Empire (UK, Canada, Australia, New Zealand, South Africa)', 'French Third Republic', 'German Empire'],
+    formations: ['British Fifth & Second Armies', 'Canadian Corps', 'German Fourth Army'],
+    commanders: [
+      { name: 'Douglas Haig', affiliation: 'British Empire', personId: 'person-haig' },
+      { name: 'Herbert Plumer', affiliation: 'British Empire' },
+      { name: 'Arthur Currie', affiliation: 'Canada' },
+      { name: 'Friedrich Sixt von Armin', affiliation: 'German Empire' },
+    ],
+    militaryStrategy:
+      'After August’s bogged-down attacks under Gough, General Plumer adopted "bite-and-hold" limited-objective assaults supported by massive artillery concentrations at Menin Road, Polygon Wood, and Broodseinde, before the Canadian Corps captured Passchendaele village in November.',
+    weaponsAndTechIds: ['tech-artillery-barrage', 'tech-medical-xray', 'tech-infantry-rifles'],
+    phases: [
+      {
+        phaseNumber: 1,
+        dateRange: '31 July – August 1917',
+        title: 'Pilckem Ridge & Summer Deluge',
+        description: 'Four million preparatory shells shatter Flanders’ ancient drainage culverts; weeks of unseasonable rain flood craters and immobilise tanks and guns.',
+        mapFocus: [2.93, 50.88],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 2,
+        dateRange: '20 September – 4 October 1917',
+        title: 'Bite-and-Hold Advances (Menin Road to Broodseinde)',
+        description: 'Dry weather briefly returns; methodical British, Australian, and New Zealand assaults overwhelm German concrete pillboxes along the ridge.',
+        mapFocus: [2.99, 50.87],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 3,
+        dateRange: '26 October – 10 November 1917',
+        title: 'Capture of Passchendaele Village',
+        description: 'Advancing along narrow wooden duckboard tracks across flooded mud, the Canadian Corps secures the ruined crest of Passchendaele at heavy cost.',
+        mapFocus: [3.021, 50.901],
+        certainty: 'documented',
+      },
+    ],
+    humanImpact:
+      'Passchendaele became synonymous with the physical extremes of the Great War—men and pack animals drowned in shell holes, and evacuation of wounded required six to eight stretcher-bearers per casualty across miles of mud.',
+    outcomes:
+      'Allied forces gained roughly five miles of ruined ridge, insufficient to reach the Belgian coast, though the campaign severely wore down German manpower prior to 1918.',
+    casualties: {
+      summary: 'Approximately 275,000 British Empire & French casualties and 200,000–260,000 German casualties (killed, wounded, and missing).',
+      definitionNote: 'Archival totals remain contested between British Official History figures and later reassessments of German medical returns.',
+      sourceId: 'src-cwm',
+    },
+    historiographicalNote:
+      'Scholars remain divided over whether Haig’s decision to continue operations into the October rains was strategically justified to keep German divisions away from a recovering French army.',
+    relatedEventIds: ['ev-passchendaele-1917', 'ev-armistice-1918'],
+    relatedDocumentIds: ['doc-trench-correspondence'],
+    relatedBattleIds: ['battle-somme', 'battle-hundred-days'],
+    sourceIds: ['src-cwm', 'src-iwm', 'src-awm'],
+  },
+  {
+    id: 'battle-hundred-days',
+    title: 'The Hundred Days Offensive',
+    subtitle: 'Combined-Arms Breakthrough to the Armistice',
+    period: 'ww1',
+    dateRange: '8 August – 11 November 1918',
+    startYear: 1918,
+    endYear: 1918,
+    theatre: 'Western Front',
+    locationName: 'Amiens to Mons & the Meuse-Argonne, France & Belgium',
+    coordinates: [2.72, 49.89],
+    heroImageKey: 'ww1WesternFront',
+    overview:
+      'The decisive Allied counter-offensive of 1918 that shattered the German Army on the Western Front, broke the Hindenburg Line, and compelled Germany to request an armistice.',
+    strategicContext:
+      'After Germany’s Spring Offensives (Kaiserschlacht) exhausted its elite assault divisions without winning the war, unified Allied command under Marshal Ferdinand Foch coordinated simultaneous British, Commonwealth, French, and newly arrived American offensives.',
+    participatingNations: ['British Empire (UK, Canada, Australia, New Zealand)', 'French Third Republic', 'United States', 'Belgium', 'German Empire'],
+    formations: ['Allied Armies under Supreme Commander Foch', 'American Expeditionary Forces (Meuse-Argonne)', 'German Army Groups'],
+    commanders: [
+      { name: 'Ferdinand Foch', affiliation: 'France (Allied Supreme Commander)', personId: 'person-foch' },
+      { name: 'Douglas Haig', affiliation: 'British Empire', personId: 'person-haig' },
+      { name: 'John J. Pershing', affiliation: 'United States', personId: 'person-pershing' },
+      { name: 'Erich Ludendorff', affiliation: 'German Empire' },
+    ],
+    militaryStrategy:
+      'Rather than months-long single-sector battering, Foch launched rolling, staggered combined-arms blows integrating predicted artillery fire (sound-ranging and flash-spotting), tanks, ground-attack aircraft, and decentralised infantry tactics—starting at Amiens on 8 August.',
+    weaponsAndTechIds: ['tech-tanks', 'tech-aviation', 'tech-artillery-barrage', 'tech-field-radio'],
+    phases: [
+      {
+        phaseNumber: 1,
+        dateRange: '8–12 August 1918',
+        title: 'Battle of Amiens',
+        description: 'Canadian, Australian, British, and French troops backed by over 400 tanks advance up to eight miles on the first day—termed by Ludendorff "the black day of the German Army."',
+        mapFocus: [2.52, 49.87],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 2,
+        dateRange: '26 September – 10 October 1918',
+        title: 'Breaching the Hindenburg Line & Meuse-Argonne',
+        description: 'Allied forces storm the St Quentin Canal and Canal du Nord while over 1.2 million U.S. troops press north through the Argonne Forest.',
+        mapFocus: [3.25, 50.0],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 3,
+        dateRange: 'October – 11 November 1918',
+        title: 'Liberation of Occupied Towns & Compiègne Armistice',
+        description: 'With Austria-Hungary and the Ottoman Empire collapsing and revolution erupting in Germany, German delegates sign the Armistice in a railway carriage at Compiègne.',
+        mapFocus: [3.95, 50.45],
+        certainty: 'documented',
+      },
+    ],
+    humanImpact:
+      'Fighting continued right up to 11:00 a.m. on 11 November 1918, claiming over 2,700 dead on the final morning alone—a stark reminder of the war’s human toll even as peace approached.',
+    outcomes:
+      'Ended the First World War on the Western Front, forced the abdication of Kaiser Wilhelm II, and reshaped the political map of Europe through the 1919 Paris Peace Conference.',
+    casualties: {
+      summary: 'Approximately 1,070,000 Allied casualties and 1,170,000 German casualties (including ~385,000 German prisoners of war) across the four-month campaign.',
+      definitionNote: 'Combines Amiens, Second Somme, Hindenburg Line, Flanders, and Meuse-Argonne sectors.',
+      sourceId: 'src-iwm',
+    },
+    historiographicalNote:
+      'Historians view the Hundred Days as the birth of modern all-arms operational warfare, refuting earlier narratives that WWI ended solely from home-front collapse without decisive military defeat in the field.',
+    relatedEventIds: ['ev-hundred-days-1918', 'ev-armistice-1918'],
+    relatedDocumentIds: ['doc-armistice-1918'],
+    relatedBattleIds: ['battle-somme', 'battle-passchendaele'],
+    sourceIds: ['src-iwm', 'src-tna', 'src-nara', 'src-cwm'],
+  },
+  {
+    id: 'battle-britain',
+    title: 'The Battle of Britain',
+    subtitle: 'Air Defence, Radar Integration & The Blitz',
+    period: 'ww2',
+    dateRange: '10 July – 31 October 1940',
+    startYear: 1940,
+    endYear: 1940,
+    theatre: 'Western Front',
+    locationName: 'Southern England & the English Channel',
+    coordinates: [-0.45, 51.12],
+    heroImageKey: 'ww2NormandyCoast',
+    overview:
+      'The first major military campaign fought entirely by air forces. Royal Air Force Fighter Command—supported by multinational pilots, Chain Home radar, and the Dowding System—denied the Luftwaffe air superiority over southern England, forcing the indefinite postponement of Germany’s planned amphibious invasion (Operation Sea Lion).',
+    strategicContext:
+      'Following the Fall of France in June 1940, Britain stood as the sole remaining European belligerent opposing Nazi Germany. Hitler directed the Luftwaffe to destroy RAF Fighter Command prior to crossing the Channel.',
+    participatingNations: ['United Kingdom & Commonwealth (Canada, Australia, New Zealand, South Africa)', 'Allied Exiled Squadrons (Poland, Czechoslovakia, Belgium, France, Norway)', 'Nazi Germany', 'Kingdom of Italy (late phase)'],
+    formations: ['RAF Fighter Command (Groups 10, 11, 12, 13)', 'Luftflotten 2, 3, and 5'],
+    commanders: [
+      { name: 'Hugh Dowding', affiliation: 'United Kingdom' },
+      { name: 'Keith Park', affiliation: 'New Zealand / RAF' },
+      { name: 'Hermann Göring', affiliation: 'Nazi Germany' },
+      { name: 'Albert Kesselring', affiliation: 'Nazi Germany' },
+    ],
+    militaryStrategy:
+      'Rather than flying wasteful standing patrols, the Dowding System fused coastal Chain Home radar plots with Royal Observer Corps visual sightings in subterranean filter rooms, vectoring Spitfire and Hurricane squadrons economically against incoming raids.',
+    weaponsAndTechIds: ['tech-radar', 'tech-aviation', 'tech-field-radio'],
+    phases: [
+      {
+        phaseNumber: 1,
+        dateRange: '10 July – 11 August 1940',
+        title: 'Kanalkampf (Channel Convoy Battles)',
+        description: 'Luftwaffe probes British coastal shipping and radar coverage to draw RAF fighters over the Channel.',
+        mapFocus: [1.1, 50.95],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 2,
+        dateRange: '12 August – 6 September 1940',
+        title: 'Assault on Radar Stations & Airfields',
+        description: 'Sustained German strikes against 11 Group sector airfields push RAF pilot reserves to critical strain.',
+        mapFocus: [0.1, 51.3],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 3,
+        dateRange: '7 September – 31 October 1940',
+        title: 'Shift to London & Battle of Britain Day (15 September)',
+        description: 'Redirecting raids to London relieves battered RAF airfields; heavy Luftwaffe losses on 15 September lead Hitler to postpone Operation Sea Lion indefinitely as night bombing (The Blitz) intensifies.',
+        mapFocus: [-0.12, 51.5],
+        certainty: 'documented',
+      },
+    ],
+    humanImpact:
+      'While fighter pilots endured extreme sortie exhaustion, the subsequent Blitz killed over 43,000 British civilians between September 1940 and May 1941, driving families into Underground stations and Anderson shelters.',
+    outcomes:
+      'Marked Germany’s first major operational defeat of the Second World War, preserving Britain as an Atlantic bastion and future staging ground for the liberation of Western Europe.',
+    casualties: {
+      summary: 'RAF Fighter Command: 544 aircrew killed and ~1,547 aircraft lost. Luftwaffe: ~2,585 aircrew killed or missing, ~925 captured, and ~1,887 aircraft lost. Over 14,000 British civilians killed during the July–October battle period alone.',
+      definitionNote: 'Aircraft totals reflect operational losses documented by Air Historical Branch and Luftwaffe Quartermaster General returns.',
+      sourceId: 'src-iwm',
+    },
+    historiographicalNote:
+      'Historians highlight the vital contribution of non-British pilots (nearly 20% of Fighter Command, including Polish No. 303 Squadron) and the Women’s Auxiliary Air Force (WAAF) radar plotters who made the Dowding System function.',
+    relatedEventIds: ['ev-battle-britain-1940', 'ev-fall-france-1940'],
+    relatedDocumentIds: ['doc-atlantic-charter'],
+    relatedBattleIds: ['battle-atlantic', 'battle-normandy'],
+    sourceIds: ['src-iwm', 'src-tna'],
+  },
+  {
+    id: 'battle-atlantic',
+    title: 'The Battle of the Atlantic',
+    subtitle: 'The Longest Continuous Campaign of the Second World War',
+    period: 'ww2',
+    dateRange: '3 September 1939 – 8 May 1945',
+    startYear: 1939,
+    endYear: 1945,
+    theatre: 'Atlantic & Naval',
+    locationName: 'North & Mid-Atlantic Maritime Convoy Routes',
+    coordinates: [-28.5, 51.8],
+    heroImageKey: 'ww2NormandyCoast',
+    overview:
+      'A nearly six-year struggle for control of the transatlantic maritime lifelines carrying food, fuel, munitions, and troops from North America to Britain and the Soviet Union. Victory depended as much on cryptography, industrial shipbuilding, and radar as on surface escorts.',
+    strategicContext:
+      'Britain required over 40 million tons of imported food and raw materials annually to survive and wage war. Admiral Karl Dönitz sought to sink Allied merchant tonnage faster than shipyards could replace it using U-boat "wolfpack" (Rudeltaktik) attacks.',
+    participatingNations: ['United Kingdom', 'Canada', 'United States', 'Norway & Allied Merchant Navies', 'Nazi Germany', 'Kingdom of Italy'],
+    formations: ['Royal Navy Western Approaches Command', 'Royal Canadian Navy', 'U.S. Atlantic Fleet', 'Kriegsmarine U-Bootwaffe'],
+    commanders: [
+      { name: 'Max Horton', affiliation: 'United Kingdom' },
+      { name: 'Leonard Murray', affiliation: 'Canada' },
+      { name: 'Karl Dönitz', affiliation: 'Nazi Germany' },
+    ],
+    militaryStrategy:
+      'Allied survival hinged on escorted convoys, Bletchley Park’s decryption of Naval Enigma (Triton/Shark), centimetric airborne radar closing the Mid-Atlantic "Air Gap," high-frequency direction finding (HF/DF), and mass-produced Liberty ships.',
+    weaponsAndTechIds: ['tech-cryptography', 'tech-submarines-naval', 'tech-radar'],
+    phases: [
+      {
+        phaseNumber: 1,
+        dateRange: '1939 – 1941',
+        title: 'Early Convoy Struggles & Capture of U-110 Enigma',
+        description: 'Following the Fall of France, U-boats operate from French Atlantic ports; HMS Bulldog captures Enigma keys from U-110 in May 1941.',
+        mapFocus: [-22.0, 56.5],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 2,
+        dateRange: '1942 – March 1943',
+        title: 'Peak Losses & The Four-Rotor Cipher Blackout',
+        description: 'German addition of a fourth Enigma rotor blinds Allied cryptanalysts for ten months while U-boats inflict heavy merchant losses off North America and in the Mid-Atlantic.',
+        mapFocus: [-35.0, 49.0],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 3,
+        dateRange: 'May 1943 – May 1945',
+        title: 'Black May & Allied Maritime Ascendancy',
+        description: 'Very-long-range B-24 Liberators, escort carriers, support groups, and restored Ultra intelligence sink 41 U-boats in May 1943, forcing Dönitz to withdraw from North Atlantic convoy lanes.',
+        mapFocus: [-30.0, 53.0],
+        certainty: 'documented',
+      },
+    ],
+    humanImpact:
+      'Civilian Merchant Navy mariners—including British, Canadian, Norwegian, Indian, Chinese, and West African seamen—faced freezing water, burning oil, and casualty rates exceeding most uniformed services.',
+    outcomes:
+      'Securing the Atlantic enabled the logistics build-up in Britain for Operation Overlord and Arctic Lend-Lease deliveries to the USSR.',
+    casualties: {
+      summary: 'Allied losses: ~36,200 naval personnel, ~36,000 merchant mariners, and ~3,500 merchant vessels (~14.5 million gross tons). German U-boat arm: ~28,000–30,000 submariners killed (~75% fatality rate) and 783 U-boats lost.',
+      definitionNote: 'Merchant marine statistics compile British, Commonwealth, Allied, and neutral shipping sunk in Atlantic and Arctic convoy zones.',
+      sourceId: 'src-cwm',
+    },
+    historiographicalNote:
+      'Churchill famously wrote that "the only thing that ever really frightened me during the war was the U-boat peril," underscoring how closely Allied strategy depended on industrial and cryptographic endurance.',
+    relatedEventIds: ['ev-atlantic-1943', 'ev-ww2-outbreak-1939'],
+    relatedDocumentIds: ['doc-atlantic-charter'],
+    relatedBattleIds: ['battle-britain', 'battle-normandy'],
+    sourceIds: ['src-cwm', 'src-tna', 'src-iwm'],
+  },
+  {
+    id: 'battle-stalingrad',
+    title: 'The Battle of Stalingrad',
+    subtitle: 'Urban Attrition & Encirclement on the Volga',
+    period: 'ww2',
+    dateRange: '23 August 1942 – 2 February 1943',
+    startYear: 1942,
+    endYear: 1943,
+    theatre: 'Eastern Front',
+    locationName: 'Stalingrad (modern Volgograd), Soviet Union',
+    coordinates: [44.5133, 48.708],
+    heroImageKey: 'homefrontHall',
+    overview:
+      'The decisive turning point on the Eastern Front and one of the largest, deadliest battles in recorded history. After months of ruinous street-by-street combat inside the bombed industrial city on the Volga, Soviet armies launched Operation Uranus, encircling and destroying the German Sixth Army and Axis allied formations.',
+    strategicContext:
+      'Germany’s 1942 summer offensive (Case Blue / Fall Blau) aimed to seize the oil fields of the Caucasus and sever Volga River transport at Stalingrad. Overextended Axis flanks guarded by under-equipped Romanian, Italian, and Hungarian armies created a fatal vulnerability.',
+    participatingNations: ['Soviet Union', 'Nazi Germany', 'Kingdom of Romania', 'Kingdom of Italy', 'Kingdom of Hungary'],
+    formations: ['Soviet 62nd & 64th Armies, Don/Stalingrad/Southwestern Fronts', 'German Sixth Army & Fourth Panzer Army'],
+    commanders: [
+      { name: 'Georgy Zhukov', affiliation: 'Soviet Union', personId: 'person-zhukov' },
+      { name: 'Aleksandr Vasilevsky', affiliation: 'Soviet Union' },
+      { name: 'Vasily Chuikov', affiliation: 'Soviet Union' },
+      { name: 'Friedrich Paulus', affiliation: 'Nazi Germany' },
+    ],
+    militaryStrategy:
+      'Inside the city, Chuikov’s 62nd Army "hugged" German lines within grenade range to neutralise Luftwaffe dive-bombing, while Zhukov and Vasilevsky secretly amassed over one million troops north and south of the city for the double envelopment of Operation Uranus (19 November 1942).',
+    weaponsAndTechIds: ['tech-tanks', 'tech-artillery-barrage', 'tech-infantry-rifles'],
+    phases: [
+      {
+        phaseNumber: 1,
+        dateRange: '23 August – 18 November 1942',
+        title: 'Aerial Destruction & Factory District Combat',
+        description: 'Massive Luftwaffe raids devastate residential districts; brutal fighting rages across Mamaev Kurgan, the Tractor Factory, Barrikady, and Red October steelworks.',
+        mapFocus: [44.54, 48.74],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 2,
+        dateRange: '19 – 23 November 1942',
+        title: 'Operation Uranus Encirclement',
+        description: 'Soviet armoured pincers break through Romanian flanks northwest and south of Stalingrad, linking up at Kalach-on-Don to trap ~290,000 Axis troops.',
+        mapFocus: [43.53, 48.69],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 3,
+        dateRange: 'December 1942 – 2 February 1943',
+        title: 'Failure of Winter Storm & Axis Surrender',
+        description: 'Hitler forbids a breakout; German relief efforts stall and Luftwaffe airlifts deliver a fraction of required rations. Starving remnants under Field Marshal Paulus surrender on 31 January – 2 February 1943.',
+        mapFocus: [44.5133, 48.708],
+        certainty: 'documented',
+      },
+    ],
+    humanImpact:
+      'Tens of thousands of civilians—many not evacuated before August’s bombing—perished in burning timber quarters, cellars, and Volga ferry crossings. Of roughly 91,000 Axis troops taken prisoner at surrender, only about 5,000–6,000 survived disease, frostbite, and captivity to return after the war.',
+    outcomes:
+      'Permanently shifted strategic initiative on the Eastern Front to the Red Army, shattered the aura of Wehrmacht invincibility, and weakened Axis coalitions across Europe.',
+    casualties: {
+      summary: 'Approximately 1.1 million Soviet military casualties (including ~478,000 dead/missing), ~750,000–850,000 Axis military casualties (killed, wounded, missing, and captured), and at least 40,000 civilian deaths.',
+      definitionNote: 'Soviet figures follow post-1991 Russian archival disclosures (Krivosheev); Axis figures aggregate German, Romanian, Italian, and Hungarian losses across the Stalingrad strategic defensive and offensive operations.',
+      sourceId: 'src-bundesarchiv',
+    },
+    historiographicalNote:
+      'Recent scholarship emphasizes both the operational brilliance of Operation Uranus and the catastrophic human cost imposed by totalitarian command structures on both sides.',
+    relatedEventIds: ['ev-stalingrad-1942', 'ev-barbarossa-1941'],
+    relatedDocumentIds: ['doc-german-surrender-1945'],
+    relatedBattleIds: ['battle-normandy', 'battle-midway'],
+    sourceIds: ['src-bundesarchiv', 'src-iwm', 'src-icrc'],
+  },
+  {
+    id: 'battle-midway',
+    title: 'The Battle of Midway',
+    subtitle: 'Carrier Aviation & Cryptanalytic Decisiveness in the Pacific',
+    period: 'ww2',
+    dateRange: '4 – 7 June 1942',
+    startYear: 1942,
+    endYear: 1942,
+    theatre: 'Pacific & Asia',
+    locationName: 'Midway Atoll, Central Pacific Ocean',
+    coordinates: [-177.37, 28.21],
+    heroImageKey: 'ww2NormandyCoast',
+    overview:
+      'Six months after the attack on Pearl Harbor, the U.S. Navy decisively defeated an Imperial Japanese Navy carrier strike force northwest of Midway Atoll, permanently altering the naval balance of power in the Pacific War.',
+    strategicContext:
+      'Admiral Isoroku Yamamoto sought to lure and destroy the remaining U.S. Pacific Fleet aircraft carriers by threatening Midway Atoll. Unknown to Japan, U.S. Navy cryptanalysts at Station HYPO (Pearl Harbor) had broken significant portions of the Japanese naval code JN-25b, confirming "AF" was Midway.',
+    participatingNations: ['United States', 'Empire of Japan'],
+    formations: ['U.S. Task Forces 16 & 17 (Enterprise, Hornet, Yorktown)', 'IJN First Air Fleet / Kidō Butai (Akagi, Kaga, Sōryū, Hiryū)'],
+    commanders: [
+      { name: 'Chester W. Nimitz', affiliation: 'United States', personId: 'person-nimitz' },
+      { name: 'Raymond A. Spruance', affiliation: 'United States' },
+      { name: 'Isoroku Yamamoto', affiliation: 'Empire of Japan', personId: 'person-yamamoto' },
+      { name: 'Chūichi Nagumo', affiliation: 'Empire of Japan' },
+    ],
+    militaryStrategy:
+      'Forewarned by intelligence, Admiral Nimitz positioned three carriers (including the rapidly repaired USS Yorktown) northeast of Midway to ambush the Japanese carrier striking force while its decks were congested switching between land-attack bombs and anti-ship torpedoes.',
+    weaponsAndTechIds: ['tech-cryptography', 'tech-aviation', 'tech-submarines-naval'],
+    phases: [
+      {
+        phaseNumber: 1,
+        dateRange: 'Early Morning, 4 June 1942',
+        title: 'Japanese Strike on Midway & Reconnaissance Dilemma',
+        description: 'Japanese aircraft bomb Midway Atoll; delayed scout reports alert Admiral Nagumo to an American carrier presence mid-rearming.',
+        mapFocus: [-177.37, 28.21],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 2,
+        dateRange: '10:20 – 10:30, 4 June 1942',
+        title: 'Five Minutes Over Kidō Butai',
+        description: 'After low-level U.S. torpedo squadrons draw Japanese Zero fighters down to wave-top altitude, Dauntless dive-bombers from Enterprise and Yorktown fatally strike Akagi, Kaga, and Sōryū.',
+        mapFocus: [-178.9, 30.2],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 3,
+        dateRange: 'Afternoon 4 June – 7 June 1942',
+        title: 'Loss of Hiryū and USS Yorktown',
+        description: 'Planes from the surviving carrier Hiryū cripple Yorktown (later sunk by submarine I-168) before U.S. dive-bombers sink Hiryū, compelling Yamamoto to cancel the invasion.',
+        mapFocus: [-179.2, 30.5],
+        certainty: 'documented',
+      },
+    ],
+    humanImpact:
+      'The battle destroyed not only four Japanese fleet carriers but also irreplaceable veteran aircrew and flight-deck mechanics whose institutional expertise Japan could not replenish during the subsequent attrition of Guadalcanal.',
+    outcomes:
+      'Halted Japanese strategic expansion in the Central Pacific and enabled the Allied counter-offensive beginning at Guadalcanal in August 1942.',
+    casualties: {
+      summary: 'Empire of Japan: 3,057 killed, 4 fleet carriers, 1 heavy cruiser, and ~248 aircraft lost. United States: 307 killed, 1 fleet carrier (USS Yorktown), 1 destroyer, and ~150 aircraft lost.',
+      definitionNote: 'Verified from U.S. Navy Action Reports (NARA) and post-war Japanese operational reconstructions (Parshall & Tully).',
+      sourceId: 'src-nara',
+    },
+    historiographicalNote:
+      'Modern naval historians (notably Parshall & Tully) have revised older myths about "cluttered decks ready to launch," showing instead that Japanese doctrine’s rapid combat air patrol cycle and lack of radar left Kidō Butai exposed during rearming.',
+    relatedEventIds: ['ev-midway-1942', 'ev-pearl-harbor-1941', 'ev-guadalcanal-1942'],
+    relatedDocumentIds: ['doc-potsdam-1945'],
+    relatedBattleIds: ['battle-stalingrad', 'battle-atlantic'],
+    sourceIds: ['src-nara', 'src-loc'],
+  },
+  {
+    id: 'battle-normandy',
+    title: 'D-Day & The Battle of Normandy',
+    subtitle: 'Operation Overlord and the Opening of the Western Front',
+    period: 'ww2',
+    dateRange: '6 June – 30 August 1944',
+    startYear: 1944,
+    endYear: 1944,
+    theatre: 'Western Front',
+    locationName: 'Normandy (Calvados & Cotentin Peninsula), France',
+    coordinates: [-0.88, 49.37],
+    heroImageKey: 'ww2NormandyCoast',
+    overview:
+      'The largest amphibious invasion in history. On 6 June 1944, Allied naval, air, airborne, and ground forces landed across five Normandy beaches—Utah, Omaha, Gold, Juno, and Sword—initiating the gruelling eleven-week campaign that liberated Paris and shattered German armies in western France.',
+    strategicContext:
+      'Following sustained Soviet pressure for a second front in Western Europe, the Western Allies planned Operation Overlord for over a year, pairing massive industrial logistics and artificial Mulberry harbours with Operation Fortitude—a comprehensive deception convincing Berlin the main landing would strike Pas-de-Calais.',
+    participatingNations: ['United States', 'United Kingdom', 'Canada', 'Free France', 'Poland', 'Norway, Netherlands, Belgium, Czechoslovakia, Australia, New Zealand', 'Nazi Germany'],
+    formations: ['SHAEF / 21st Army Group (U.S. First & Third Armies, British Second Army, First Canadian Army)', 'Wehrmacht Army Group B'],
+    commanders: [
+      { name: 'Dwight D. Eisenhower', affiliation: 'United States (Supreme Commander)', personId: 'person-eisenhower' },
+      { name: 'Bernard Montgomery', affiliation: 'United Kingdom', personId: 'person-montgomery' },
+      { name: 'Omar Bradley', affiliation: 'United States' },
+      { name: 'Gerd von Rundstedt & Erwin Rommel', affiliation: 'Nazi Germany', personId: 'person-rommel' },
+    ],
+    militaryStrategy:
+      'Allied air supremacy isolated Normandy’s bridges and rail lines before airborne drops secured the flanks overnight. After securing the beachhead, bitter fighting through Norman bocage hedgerows and around Caen culminated in Operation Cobra and the encirclement of German forces in the Falaise Pocket.',
+    weaponsAndTechIds: ['tech-mulberry', 'tech-radar', 'tech-tanks', 'tech-aviation', 'tech-medical-xray'],
+    phases: [
+      {
+        phaseNumber: 1,
+        dateRange: '6 June 1944',
+        title: 'Operation Neptune — The D-Day Landings',
+        description: 'Over 156,000 Allied troops land via sea and air across a 50-mile stretch of coast; fierce German resistance at Omaha Beach is overcome through small-unit initiative and close naval gunfire.',
+        mapFocus: [-0.88, 49.37],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 2,
+        dateRange: '7 June – 24 July 1944',
+        title: 'Cherbourg, Caen & The Bocage Attrition',
+        description: 'British and Canadian forces draw German panzer divisions around Caen while U.S. forces capture the deep-water port of Cherbourg and battle through dense hedgerow country.',
+        mapFocus: [-0.37, 49.18],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 3,
+        dateRange: '25 July – 30 August 1944',
+        title: 'Operation Cobra, Falaise Pocket & Liberation of Paris',
+        description: 'Allied breakout sweeps across Brittany and closes the Falaise Pocket; French 2nd Armoured Division and Resistance fighters liberate Paris on 25 August 1944.',
+        mapFocus: [-0.19, 48.89],
+        certainty: 'documented',
+      },
+    ],
+    humanImpact:
+      'Approximately 20,000 French civilians were killed during the Normandy campaign—principally by Allied strategic and tactical bombardments of towns like Caen, Saint-Lô, and Le Havre—and over 300,000 were left homeless.',
+    outcomes:
+      'Established an irreversible Western Allied foothold in continental Europe, inflicting catastrophic materiel and personnel losses on German forces in the west simultaneous with the Soviet Operation Bagration in the east.',
+    casualties: {
+      summary: 'Approximately 209,000–226,000 Allied military casualties (including ~37,000 ground forces and ~16,700 aircrew killed), ~290,000–450,000 German casualties (including ~200,000 captured), and ~20,000 French civilians killed.',
+      definitionNote: 'On D-Day (6 June) alone, documented Allied casualties totaled ~10,000, including 4,414 confirmed dead (National D-Day Memorial / SHAEF research).',
+      sourceId: 'src-nara',
+    },
+    historiographicalNote:
+      'Historians note that Normandy must be understood in conjunction with the simultaneous Soviet summer offensive Operation Bagration (June–August 1944), which destroyed German Army Group Centre and prevented Berlin from reinforcing France.',
+    relatedEventIds: ['ev-dday-1944', 'ev-liberation-paris-1944'],
+    relatedDocumentIds: ['doc-shaef-dday', 'doc-german-surrender-1945'],
+    relatedBattleIds: ['battle-stalingrad', 'battle-britain', 'battle-atlantic'],
+    sourceIds: ['src-nara', 'src-tna', 'src-iwm', 'src-cwm'],
+  },
+  {
+    id: 'battle-marne',
+    title: 'First Battle of the Marne',
+    subtitle: 'Halting the 1914 Advance on Paris & Birth of Trench Warfare',
+    period: 'ww1',
+    dateRange: '5 – 12 September 1914',
+    startYear: 1914,
+    endYear: 1914,
+    theatre: 'Western Front',
+    locationName: 'Marne River Valley, Northeast of Paris, France',
+    coordinates: [3.15, 48.95],
+    heroImageKey: 'parchmentDispatch',
+    overview:
+      'Anglo-French forces launched a decisive counter-offensive along the Marne River valley within thirty miles of Paris, halting the German Schlieffen-Moltke advance and forcing a retreat to the Aisne heights.',
+    strategicContext:
+      'Overstretched German supply lines, damaged Belgian railways, and French lateral rail redeployment under General Joseph Joffre created a thirty-mile gap between the German First and Second Armies.',
+    participatingNations: ['France', 'United Kingdom', 'German Empire'],
+    formations: ['French Fifth, Sixth & Ninth Armies', 'British Expeditionary Force (BEF)', 'German First & Second Armies'],
+    commanders: [
+      { name: 'Joseph Joffre', affiliation: 'France' },
+      { name: 'Ferdinand Foch', affiliation: 'France', personId: 'person-foch' },
+      { name: 'Sir John French', affiliation: 'United Kingdom' },
+      { name: 'Helmuth von Moltke & Alexander von Kluck', affiliation: 'German Empire' },
+    ],
+    militaryStrategy:
+      'French Sixth Army struck the exposed German right flank from Paris—famously ferrying reserves in requisitioned Renault taxis—while the BEF and French Fifth Army drove into the gap north of the Marne.',
+    weaponsAndTechIds: ['tech-infantry-rifles', 'tech-artillery'],
+    phases: [
+      {
+        phaseNumber: 1,
+        dateRange: '5 – 7 September 1914',
+        title: 'Flank Counter-Attack Along the Ourcq',
+        description: 'Maunoury’s Sixth Army strikes Kluck’s flank, forcing German corps to wheel west and widen the breach.',
+        mapFocus: [2.85, 49.02],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 2,
+        dateRange: '8 – 12 September 1914',
+        title: 'Crossing the Petit Morin & German Withdrawal',
+        description: 'Allied advances across the Petit Morin and Saint-Gond marshes compel German forces to fall back to entrenched positions on the Aisne.',
+        mapFocus: [3.45, 48.92],
+        certainty: 'documented',
+      },
+    ],
+    humanImpact:
+      'More than 500,000 combined casualties fell in a single week of open-country manoeuvre warfare while tens of thousands of French villagers fled the Marne valley.',
+    outcomes:
+      'Ended Germany’s hope of knocking France out of the war in six weeks, triggering the "Race to the Sea" and four years of continuous Western Front trench deadlock.',
+    casualties: {
+      summary: 'Approximately 263,000 Allied casualties (~80,000 French and 1,700 British killed) and ~220,000–250,000 German casualties.',
+      definitionNote: 'Figures reflect combined killed, wounded, and missing across the 5–12 September engagements along the Paris–Verdun line.',
+      sourceId: 'src-iwm',
+    },
+    historiographicalNote:
+      'Modern archival scholarship emphasises that Joffre’s strategic railway logistics—moving whole corps from Alsace to Paris—mattered far more than the symbolic Paris taxicab convoy.',
+    relatedEventIds: ['ev-marne-1914', 'ev-mobilisation-1914'],
+    relatedDocumentIds: ['doc-field-dispatch-1916'],
+    relatedBattleIds: ['battle-verdun', 'battle-somme'],
+    sourceIds: ['src-iwm', 'src-tna'],
+  },
+  {
+    id: 'battle-jutland',
+    title: 'Battle of Jutland',
+    subtitle: 'The Largest Battleship Fleet Clash of the First World War',
+    period: 'ww1',
+    dateRange: '31 May – 1 June 1916',
+    startYear: 1916,
+    endYear: 1916,
+    theatre: 'Atlantic & Naval',
+    locationName: 'North Sea off the Jutland Peninsula, Denmark',
+    coordinates: [5.7, 56.8],
+    heroImageKey: 'museumVitrineWW2',
+    overview:
+      'The only full-scale clash between the British Royal Navy Grand Fleet and the Imperial German High Seas Fleet, involving 250 warships and over 100,000 sailors across thirty-six hours of misty North Sea gunnery.',
+    strategicContext:
+      'Suffering under the British naval blockade, Admiral Reinhard Scheer sought to lure and destroy isolated British battlecruiser squadrons before the main Grand Fleet could intervene.',
+    participatingNations: ['United Kingdom (including Australian & Canadian personnel)', 'German Empire'],
+    formations: ['Royal Navy Grand Fleet (28 dreadnoughts, 9 battlecruisers)', 'Imperial German High Seas Fleet (16 dreadnoughts, 5 battlecruisers)'],
+    commanders: [
+      { name: 'Sir John Jellicoe', affiliation: 'United Kingdom' },
+      { name: 'David Beatty', affiliation: 'United Kingdom' },
+      { name: 'Reinhard Scheer & Franz von Hipper', affiliation: 'German Empire' },
+    ],
+    militaryStrategy:
+      'Admiralty Room 40 intercepts alerted the Grand Fleet to sortie early; after devastating battlecruiser duels, Jellicoe crossed the German "T" twice in fading North Sea visibility before Scheer broke contact overnight.',
+    weaponsAndTechIds: ['tech-naval'],
+    phases: [
+      {
+        phaseNumber: 1,
+        dateRange: '31 May 1916 (15:48–18:00)',
+        title: 'Run to the South & Battlecruiser Losses',
+        description: 'Hipper’s gunners sink HMS Indefatigable and HMS Queen Mary during the opening high-speed duel.',
+        mapFocus: [5.85, 56.7],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 2,
+        dateRange: '31 May – 1 June 1916',
+        title: 'Grand Fleet Deployment & Night Breakout',
+        description: 'Jellicoe deploys cleanly across the German van, forcing Scheer into emergency battle turns and a perilous night escape past Horns Reef.',
+        mapFocus: [5.55, 56.9],
+        certainty: 'documented',
+      },
+    ],
+    humanImpact:
+      '8,645 sailors were killed—6,094 British and 2,551 German—many trapped instantly inside catastrophic cordite magazine explosions.',
+    outcomes:
+      'Although Germany inflicted heavier tonnage losses, Britain preserved strategic command of the North Sea and sustained the economic blockade that crippled the Central Powers by 1918.',
+    casualties: {
+      summary: '6,094 British killed and 14 ships sunk (113,300 tons); 2,551 German killed and 11 ships sunk (62,300 tons).',
+      definitionNote: 'Includes crew lost on HMS Invincible, Queen Mary, Indefatigable, and SMS Lützow.',
+      sourceId: 'src-tna',
+    },
+    historiographicalNote:
+      'Post-war debates between Jellicoe and Beatty partisans gave way to consensus that Jellicoe’s caution avoided losing the war in an afternoon while preserving the blockade.',
+    relatedEventIds: ['ev-verdun-1916'],
+    relatedDocumentIds: ['doc-field-dispatch-1916'],
+    relatedBattleIds: ['battle-atlantic', 'battle-marne'],
+    sourceIds: ['src-tna', 'src-iwm'],
+  },
+  {
+    id: 'battle-caporetto',
+    title: 'Battle of Caporetto (Twelfth Isonzo)',
+    subtitle: 'Alpine Breakthrough & Reconstruction Along the Piave Line',
+    period: 'ww1',
+    dateRange: '24 October – 19 November 1917',
+    startYear: 1917,
+    endYear: 1917,
+    theatre: 'Italian Front',
+    locationName: 'Kobarid (Caporetto), Upper Isonzo Valley & Friuli Plain',
+    coordinates: [13.58, 46.25],
+    heroImageKey: 'photoframeCaporetto',
+    overview:
+      'Reinforced by German mountain stormtroop divisions, Austro-Hungarian forces broke through the Italian Second Army in the misty Julian Alps near Caporetto, forcing a dramatic 100-kilometre retreat to the Piave River.',
+    strategicContext:
+      'After eleven exhausting Isonzo offensives, Italian alpine lines lay thinly manned in deep valley pockets when Vienna requested German Stosstruppen and poison-gas artillery support.',
+    participatingNations: ['Kingdom of Italy', 'Austria-Hungary', 'German Empire', 'France & United Kingdom (reinforcements)'],
+    formations: ['Italian Second & Third Armies', 'Austro-German Fourteenth Army'],
+    commanders: [
+      { name: 'Luigi Cadorna & Armando Diaz', affiliation: 'Kingdom of Italy' },
+      { name: 'Otto von Below', affiliation: 'German Empire' },
+      { name: 'Svetozar Boroević', affiliation: 'Austria-Hungary' },
+    ],
+    militaryStrategy:
+      'Short, intense gas-and-HE bombardments targeted valley communications before light alpine infiltration columns bypassed ridge forts along mountain trails—a blueprint later expanded in Spring 1918.',
+    weaponsAndTechIds: ['tech-artillery', 'tech-infantry-rifles'],
+    phases: [
+      {
+        phaseNumber: 1,
+        dateRange: '24 – 27 October 1917',
+        title: 'Alpine Valley Infiltration at Kobarid',
+        description: 'Stormtroop units infiltrate foggy Isonzo valley corridors, severing field telephone lines and outflanking high-altitude Italian batteries.',
+        mapFocus: [13.58, 46.25],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 2,
+        dateRange: '28 October – 19 November 1917',
+        title: 'Retreat Across Friuli & Stand on the Piave',
+        description: 'Under new commander Armando Diaz, Italian divisions rally along the swollen Piave River and Monte Grappa ridges.',
+        mapFocus: [12.22, 45.82],
+        certainty: 'documented',
+      },
+    ],
+    humanImpact:
+      'Over 400,000 Friulian and Venetian civilians evacuated southward ahead of advancing armies alongside nearly 300,000 captured Italian troops traced via ICRC Geneva rolls.',
+    outcomes:
+      'Prompted sweeping reform of Italian military leadership and welfare under Armando Diaz, uniting national defence along the Piave until victory at Vittorio Veneto in 1918.',
+    casualties: {
+      summary: 'Approximately 10,000–13,000 Italian killed, ~30,000 wounded, and ~265,000–295,000 captured; ~50,000–70,000 Austro-German casualties.',
+      definitionNote: 'Includes soldiers separated during the chaotic Tagliamento and Friuli withdrawal documented in ICRC POW archives.',
+      sourceId: 'src-icrc',
+    },
+    historiographicalNote:
+      'Later historians moved beyond Cadorna’s wartime accusation of a "military strike," demonstrating how tactical surprise, topography, and command rigidity drove the collapse.',
+    relatedEventIds: ['ev-passchendaele-1917'],
+    relatedDocumentIds: ['doc-icrc-pow-1916'],
+    relatedBattleIds: ['battle-gallipoli', 'battle-passchendaele'],
+    sourceIds: ['src-icrc', 'src-iwm'],
+  },
+  {
+    id: 'battle-el-alamein',
+    title: 'Second Battle of El Alamein',
+    subtitle: 'Turning Point of the North African Desert Campaign',
+    period: 'ww2',
+    dateRange: '23 October – 11 November 1942',
+    startYear: 1942,
+    endYear: 1942,
+    theatre: 'North Africa & Mediterranean',
+    locationName: 'El Alamein Corridor, Western Desert, Egypt',
+    coordinates: [28.95, 30.83],
+    heroImageKey: 'relicDesertCompass',
+    overview:
+      'Between the Mediterranean coast and the impassable Qattara Depression, the multinational British Eighth Army breached the Axis "Devil’s Gardens" minefields in twelve days of set-piece attrition, ending Axis hopes of seizing Egypt and the Suez Canal.',
+    strategicContext:
+      'After halting Rommel’s advance at First Alamein in July 1942, Allied supply convoys around Africa and Ultra intelligence against Mediterranean tankers tilted logistics decisively in Eighth Army’s favour.',
+    participatingNations: ['United Kingdom', 'Australia', 'New Zealand', 'South Africa', 'India', 'Free France', 'Greece', 'Nazi Germany', 'Kingdom of Italy'],
+    formations: ['British Eighth Army (X, XIII & XXX Corps)', 'Panzerarmee Afrika (German Afrika Korps & Italian X/XX/XXI Corps)'],
+    commanders: [
+      { name: 'Bernard Montgomery', affiliation: 'United Kingdom', personId: 'person-montgomery' },
+      { name: 'Erwin Rommel & Georg Stumme', affiliation: 'Nazi Germany', personId: 'person-rommel' },
+      { name: 'Ettore Bastico', affiliation: 'Kingdom of Italy' },
+    ],
+    militaryStrategy:
+      'Operation Lightfoot opened with an 882-gun barrage and moonlit sapper lane-clearing through deep anti-tank mine belts, followed by Operation Supercharge breaking the weakened Axis anti-tank screen.',
+    weaponsAndTechIds: ['tech-tanks', 'tech-artillery', 'tech-radar'],
+    phases: [
+      {
+        phaseNumber: 1,
+        dateRange: '23 – 28 October 1942',
+        title: 'Operation Lightfoot — Clearing the Devil’s Gardens',
+        description: 'Commonwealth infantry and engineers carve corridors through five-mile-deep minefields while Australian attacks pin Axis reserves in the north.',
+        mapFocus: [28.95, 30.83],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 2,
+        dateRange: '2 – 11 November 1942',
+        title: 'Operation Supercharge & Axis Pursuit',
+        description: 'Armoured breakthrough near Tel el Aqqaqir exhausts Axis fuel and armour, initiating a 1,400-mile withdrawal across Libya into Tunisia.',
+        mapFocus: [28.5, 30.86],
+        certainty: 'documented',
+      },
+    ],
+    humanImpact:
+      'Tens of thousands of Allied and Axis soldiers endured scorching heat, dysentery, and dense unexploded minefields—whose buried ordnance persisted across the Egyptian coast for decades.',
+    outcomes:
+      'Coinciding with Operation Torch in Northwest Africa and Stalingrad in the east, El Alamein irreversibly turned the strategic tide across the Mediterranean.',
+    casualties: {
+      summary: 'Approximately 13,560 Eighth Army casualties (killed, wounded, missing) and ~30,000–50,000 German and Italian casualties (including ~30,000 captured).',
+      definitionNote: 'Commonwealth records distinguish killed/missing across UK, Australian, New Zealand, South African, and Indian divisions.',
+      sourceId: 'src-iwm',
+    },
+    historiographicalNote:
+      'Historians view El Alamein alongside Torch and the Malta maritime blockade as an integrated logistical victory rather than an isolated desert duel.',
+    relatedEventIds: ['ev-stalingrad-1942'],
+    relatedDocumentIds: ['doc-shaef-dday'],
+    relatedBattleIds: ['battle-stalingrad', 'battle-normandy'],
+    sourceIds: ['src-iwm', 'src-tna', 'src-awm'],
+  },
+  {
+    id: 'battle-kursk',
+    title: 'Battle of Kursk & Prokhorovka',
+    subtitle: 'Deep Defence & Strategic Initiative on the Eastern Front',
+    period: 'ww2',
+    dateRange: '5 July – 23 August 1943',
+    startYear: 1943,
+    endYear: 1943,
+    theatre: 'Eastern Front',
+    locationName: 'Kursk Salient, Orel, Belgorod & Prokhorovka, USSR',
+    coordinates: [36.19, 51.73],
+    heroImageKey: 'relicTankPeriscope',
+    overview:
+      'Following victory at Stalingrad, the Red Army absorbed Germany’s last major Eastern Front strategic summer offensive—Operation Citadel—inside layered defensive belts stretching over 150 kilometres deep before launching massive counter-offensives that liberated Orel, Belgorod, and Kharkov.',
+    strategicContext:
+      'Anticipating Hitler’s pincer assault against the exposed Kursk bulge, Soviet intelligence and Stavka planners constructed six concentric mine, anti-tank, and artillery echelons supported by the Steppe Front strategic reserve.',
+    participatingNations: ['Soviet Union', 'Nazi Germany'],
+    formations: ['Central, Voronezh & Steppe Fronts (Red Army)', 'Wehrmacht Army Groups Centre & South'],
+    commanders: [
+      { name: 'Georgy Zhukov', affiliation: 'Soviet Union', personId: 'person-zhukov' },
+      { name: 'Konstantin Rokossovsky & Nikolai Vatutin', affiliation: 'Soviet Union' },
+      { name: 'Erich von Manstein & Günther von Kluge', affiliation: 'Nazi Germany' },
+    ],
+    militaryStrategy:
+      'Anti-tank strongpoints (pakfronts), millions of mines, and air supremacy wore down German Panther and Tiger wedges before Soviet Operations Kutuzov and Polkovodets Rumyantsev broke open the flanks.',
+    weaponsAndTechIds: ['tech-tanks', 'tech-artillery', 'tech-aviation'],
+    phases: [
+      {
+        phaseNumber: 1,
+        dateRange: '5 – 16 July 1943',
+        title: 'Defensive Attrition & Clash at Prokhorovka',
+        description: 'Soviet Central and Voronezh Fronts blunt northern and southern armoured pincers across Ponyri and the fields near Prokhorovka.',
+        mapFocus: [36.73, 51.03],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 2,
+        dateRange: '12 July – 23 August 1943',
+        title: 'Orel, Belgorod & Kharkov Counter-Offensives',
+        description: 'Red Army mechanised armies roll westward across the Donets and Desna basins, permanently seizing the strategic initiative.',
+        mapFocus: [36.2, 50.6],
+        certainty: 'documented',
+      },
+    ],
+    humanImpact:
+      'Over 3 million soldiers and thousands of villagers across Kursk, Belgorod, and Orel endured ferocious aerial bombing, scorched-earth retreats, and immense tank and infantry losses.',
+    outcomes:
+      'Germany permanently lost the capacity to mount strategic offensives on the Eastern Front, opening the Soviet drive to the Dnieper River and Kiev.',
+    casualties: {
+      summary: 'Approximately 254,000 Red Army defensive casualties plus ~609,000 in the Orel/Belgorod counter-offensives; ~200,000+ German casualties (with contested tank write-off totals).',
+      definitionNote: 'Declassified Soviet archival studies distinguish Operation Citadel defensive losses (5–23 July) from the wider July–August counter-offensives.',
+      sourceId: 'src-bundesarchiv',
+    },
+    historiographicalNote:
+      'Post-1991 archival disclosures revised cold-war myths surrounding Prokhorovka, showing massive German anti-tank fire against charging T-34s yet confirming Citadel’s total strategic failure.',
+    relatedEventIds: ['ev-stalingrad-1942'],
+    relatedDocumentIds: ['doc-german-surrender-1945'],
+    relatedBattleIds: ['battle-stalingrad', 'battle-el-alamein'],
+    sourceIds: ['src-bundesarchiv', 'src-iwm'],
+  },
+  {
+    id: 'battle-bulge',
+    title: 'Battle of the Bulge (Ardennes Offensive)',
+    subtitle: 'Winter Counter-Offensive & Defence of Bastogne',
+    period: 'ww2',
+    dateRange: '16 December 1944 – 25 January 1945',
+    startYear: 1944,
+    endYear: 1945,
+    theatre: 'Western Front',
+    locationName: 'Ardennes Forest, Belgium & Luxembourg',
+    coordinates: [5.72, 50.0],
+    heroImageKey: 'photoframeBulge',
+    overview:
+      'Launched through freezing fog in the wooded Ardennes ridges, Germany’s final major Western Front offensive aimed to split Allied armies and seize Antwerp, but shattered against stubborn American and British resistance around Stavelot, Elsenborn Ridge, and besieged Bastogne.',
+    strategicContext:
+      'Gambled on overcast winter skies grounding Allied tactical airpower while radio silence concealed three German armies concentrating opposite a lightly held U.S. sector.',
+    participatingNations: ['United States', 'United Kingdom', 'Canada', 'Belgium', 'Luxembourg', 'Nazi Germany'],
+    formations: ['SHAEF / U.S. First & Third Armies, British XXX Corps', 'Wehrmacht Army Group B (Fifth & Sixth Panzer Armies)'],
+    commanders: [
+      { name: 'Dwight D. Eisenhower', affiliation: 'United States', personId: 'person-eisenhower' },
+      { name: 'Omar Bradley & George S. Patton', affiliation: 'United States', personId: 'person-patton' },
+      { name: 'Anthony McAuliffe (Bastogne)', affiliation: 'United States' },
+      { name: 'Gerd von Rundstedt & Walter Model', affiliation: 'Nazi Germany' },
+    ],
+    militaryStrategy:
+      'After initial penetrations created a fifty-mile salient ("bulge"), Allied road-junction defences denied German armour fuel depots; clearing skies on 23 December enabled air drops and Patton’s Third Army relief of Bastogne.',
+    weaponsAndTechIds: ['tech-tanks', 'tech-artillery', 'tech-aviation'],
+    phases: [
+      {
+        phaseNumber: 1,
+        dateRange: '16 – 22 December 1944',
+        title: 'Winter Surprise & Siege of Bastogne',
+        description: 'Armoured columns strike through dense mist, surrounding the 101st Airborne at Bastogne while Elsenborn Ridge holds the northern shoulder.',
+        mapFocus: [5.72, 50.0],
+        certainty: 'documented',
+      },
+      {
+        phaseNumber: 2,
+        dateRange: '23 December 1944 – 25 January 1945',
+        title: 'Air Resupply, Relief & Salient Reduction',
+        description: 'Clear winter weather restores Allied air strikes, U.S. Third Army breaks through to Bastogne, and combined Allied counter-attacks collapse the salient.',
+        mapFocus: [5.95, 50.28],
+        certainty: 'documented',
+      },
+    ],
+    humanImpact:
+      'Sub-zero frostbite, trench foot, and the Malmedy prisoner massacre inflicted acute suffering, while Belgian towns including St. Vith, Houffalize, and La Roche suffered heavy destruction.',
+    outcomes:
+      'Depleted Germany’s last armoured and Luftwaffe reserves just as Soviet armies opened the Vistula-Oder offensive, hastening the collapse of the Third Reich.',
+    casualties: {
+      summary: 'Approximately 89,500 U.S. casualties (~19,000 killed), ~1,400 British casualties, ~3,000 Belgian civilians killed, and ~67,000–100,000 German casualties.',
+      definitionNote: 'Remains the largest and bloodiest single battle fought by United States ground forces in the Second World War.',
+      sourceId: 'src-nara',
+    },
+    historiographicalNote:
+      'Historians highlight that the Ardennes defensive stand bought critical weeks without halting the western advance into the Rhineland by February 1945.',
+    relatedEventIds: ['ev-dday-1944', 'ev-ve-day-1945'],
+    relatedDocumentIds: ['doc-shaef-dday', 'doc-german-surrender-1945'],
+    relatedBattleIds: ['battle-normandy', 'battle-kursk'],
+    sourceIds: ['src-nara', 'src-iwm'],
+  },
+];
+
+export const BATTLE_MAP: Record<string, BattleRecord> = Object.fromEntries(
+  BATTLES.map((b) => [b.id, b])
+);

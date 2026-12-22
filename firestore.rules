@@ -1,0 +1,123 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedVisitor() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isVerifiedVisitor() && request.auth.uid == userId;
+    }
+
+    function isValidUserCollection(data, userId) {
+      return data.keys().hasAll(['ownerId', 'savedArtefactIds', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'displayName', 'savedArtefactIds', 'visitedStopIds', 'completedTrailIds', 'earnedBadgeIds', 'createdAt', 'updatedAt'])
+        && data.ownerId is string
+        && data.ownerId == userId
+        && data.ownerId == request.auth.uid
+        && (!('displayName' in data) || (data.displayName is string && data.displayName.size() <= 120))
+        && data.savedArtefactIds is list
+        && data.savedArtefactIds.size() <= 100
+        && (data.savedArtefactIds.size() == 0 || (data.savedArtefactIds[0] is string && data.savedArtefactIds[0].size() >= 1 && data.savedArtefactIds[0].size() <= 128))
+        && (!('visitedStopIds' in data) || (data.visitedStopIds is list && data.visitedStopIds.size() <= 100 && (data.visitedStopIds.size() == 0 || (data.visitedStopIds[0] is string && data.visitedStopIds[0].size() >= 1 && data.visitedStopIds[0].size() <= 128))))
+        && (!('completedTrailIds' in data) || (data.completedTrailIds is list && data.completedTrailIds.size() <= 20 && (data.completedTrailIds.size() == 0 || (data.completedTrailIds[0] is string && data.completedTrailIds[0].size() >= 1 && data.completedTrailIds[0].size() <= 128))))
+        && (!('earnedBadgeIds' in data) || (data.earnedBadgeIds is list && data.earnedBadgeIds.size() <= 20 && (data.earnedBadgeIds.size() == 0 || (data.earnedBadgeIds[0] is string && data.earnedBadgeIds[0].size() >= 1 && data.earnedBadgeIds[0].size() <= 128))))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidArtefactNote(data, userId, artefactId) {
+      return data.keys().hasAll(['ownerId', 'artefactId', 'text', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'artefactId', 'text', 'createdAt', 'updatedAt'])
+        && data.ownerId is string
+        && data.ownerId == userId
+        && data.ownerId == request.auth.uid
+        && data.artefactId is string
+        && data.artefactId == artefactId
+        && isValidId(data.artefactId)
+        && data.text is string
+        && data.text.size() <= 2000
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    match /users/{userId} {
+      allow get: if isValidId(userId) && isOwner(userId) && existing().ownerId == request.auth.uid;
+      allow list: if isOwner(userId) && existing().ownerId == request.auth.uid;
+
+      allow create: if isValidId(userId)
+        && isOwner(userId)
+        && isValidUserCollection(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isValidId(userId)
+        && isOwner(userId)
+        && isValidUserCollection(incoming(), userId)
+        && incoming().ownerId == existing().ownerId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'savedArtefactIds', 'visitedStopIds', 'completedTrailIds', 'earnedBadgeIds', 'updatedAt']);
+
+      allow delete: if isValidId(userId) && isOwner(userId) && existing().ownerId == request.auth.uid;
+
+      match /notes/{artefactId} {
+        allow get: if isValidId(userId)
+          && isValidId(artefactId)
+          && isOwner(userId)
+          && existing().ownerId == request.auth.uid
+          && get(/databases/$(database)/documents/users/$(userId)).data.ownerId == request.auth.uid;
+
+        allow list: if isOwner(userId)
+          && existing().ownerId == request.auth.uid;
+
+        allow create: if isValidId(userId)
+          && isValidId(artefactId)
+          && isOwner(userId)
+          && isValidArtefactNote(incoming(), userId, artefactId)
+          && get(/databases/$(database)/documents/users/$(userId)).data.ownerId == request.auth.uid
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+
+        allow update: if isValidId(userId)
+          && isValidId(artefactId)
+          && isOwner(userId)
+          && isValidArtefactNote(incoming(), userId, artefactId)
+          && get(/databases/$(database)/documents/users/$(userId)).data.ownerId == request.auth.uid
+          && incoming().ownerId == existing().ownerId
+          && incoming().artefactId == existing().artefactId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['text', 'updatedAt']);
+
+        allow delete: if isValidId(userId)
+          && isValidId(artefactId)
+          && isOwner(userId)
+          && existing().ownerId == request.auth.uid
+          && get(/databases/$(database)/documents/users/$(userId)).data.ownerId == request.auth.uid;
+      }
+    }
+  }
+}

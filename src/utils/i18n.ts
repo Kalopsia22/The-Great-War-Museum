@@ -1,0 +1,188 @@
+export type MuseumLanguage = 'en' | 'fr' | 'es' | 'ar';
+
+export interface LanguageMeta {
+  code: MuseumLanguage;
+  nativeName: string;
+  shortCode: string;
+  dir: 'ltr' | 'rtl';
+}
+
+export const SUPPORTED_LANGUAGES: LanguageMeta[] = [
+  { code: 'en', nativeName: 'English', shortCode: 'EN', dir: 'ltr' },
+  { code: 'fr', nativeName: 'Français', shortCode: 'FR', dir: 'ltr' },
+  { code: 'es', nativeName: 'Español', shortCode: 'ES', dir: 'ltr' },
+  { code: 'ar', nativeName: 'العربية', shortCode: 'AR', dir: 'rtl' },
+];
+
+const DICTIONARY = {
+  en: {
+    brandTitle: 'THE GREAT WAR MUSEUM',
+    navMuseum: 'Virtual Museum',
+    navCollections: 'Collections',
+    navTimeline: 'Timeline',
+    navAtlas: 'Atlas',
+    navResearch: 'Research',
+    navDirectory: 'Directory & Search',
+    foyerEyebrow: 'Monumental 3D Sanctuary · Eleven Ascending Galleries · 1914–1945',
+    foyerTitle: 'The Great War Royal Rotunda',
+    foyerSubtitle:
+      'Approach across the reflecting sanctuary into a sunlit amphitheatre, central Baobab memorial core, walkable gallery wings, and forensic 3D artefacts.',
+    enterMuseum: 'Enter the Virtual Museum',
+    startTour: 'Start Guided Tour',
+    openExhibition: 'Featured Exhibition',
+    openAtlasWing: 'Atlas Wing',
+    guidedTour: 'Guided Tour',
+    mode2d: '2D Gallery Mode',
+    mode3d: '3D Rotunda',
+    horizon: 'Horizon',
+    spiralWalk: 'Spiral Walk',
+    object360: '360° Object',
+    overview: 'Overview',
+    vrExperience: 'VR Headset',
+    exitVr: 'Exit VR',
+    personalFolio: 'My Collection',
+    accessibilityBtn: 'Access',
+    forensicTitle: 'Forensic Evidence Layer',
+    layerAll: 'All Layers',
+    layerOriginal: 'Original Surviving',
+    layerRestored: 'Restored Material',
+    layerCgi: 'Unknown / CGI Ghost',
+    evidenceLegendNote:
+      'Reconstructions visibly separate surviving original material from restoration and conjectural CGI.',
+    connectedWorld: 'Connected Historical World',
+    audioNarration: 'Listen (Audio Guide)',
+    stopNarration: 'Stop Audio Guide',
+    saveToCollection: 'Save to My Collection',
+    savedInCollection: 'Saved in Collection',
+  },
+  fr: {
+    brandTitle: 'MUSÉE DE LA GRANDE GUERRE',
+    navMuseum: 'Musée Virtuel',
+    navCollections: 'Collections',
+    navTimeline: 'Chronologie',
+    navAtlas: 'Atlas',
+    navResearch: 'Recherche',
+    navDirectory: 'Répertoire & Recherche',
+    foyerEyebrow: 'Sanctuaire 3D Monumental · Onze Galeries Ascendantes · 1914–1945',
+    foyerTitle: 'La Rotonde Royale de la Grande Guerre',
+    foyerSubtitle:
+      'Traversez le bassin réfléchissant vers un amphithéâtre baigné de lumière, son cœur de baobab mémoriel, des ailes accessibles à pied et des objets 3D forensiques.',
+    enterMuseum: 'Entrer dans le Musée Virtuel',
+    startTour: 'Visite Guidée',
+    openExhibition: 'Exposition Principale',
+    openAtlasWing: 'Aile de l’Atlas',
+    guidedTour: 'Visite Guidée',
+    mode2d: 'Mode Galerie 2D',
+    mode3d: 'Rotonde 3D',
+    horizon: 'Horizon',
+    spiralWalk: 'Spirale',
+    object360: 'Objet 360°',
+    overview: 'Vue d’ensemble',
+    vrExperience: 'Casque VR',
+    exitVr: 'Quitter VR',
+    personalFolio: 'Ma Collection',
+    accessibilityBtn: 'Accès',
+    forensicTitle: 'Couche de Preuve Forensique',
+    layerAll: 'Toutes les Couches',
+    layerOriginal: 'Original Conservé',
+    layerRestored: 'Matériau Restauré',
+    layerCgi: 'Inconnu / CGI',
+    evidenceLegendNote:
+      'Les reconstructions distinguent clairement la matière originale, la restauration et les hypothèses CGI.',
+    connectedWorld: 'Monde Historique Connecté',
+    audioNarration: 'Écouter le Guide Audio',
+    stopNarration: 'Arrêter l’Audio',
+    saveToCollection: 'Ajouter à Ma Collection',
+    savedInCollection: 'Enregistré',
+  },
+  es: {
+    brandTitle: 'MUSEO DE LA GRAN GUERRA',
+    navMuseum: 'Museo Virtual',
+    navCollections: 'Colecciones',
+    navTimeline: 'Línea de Tiempo',
+    navAtlas: 'Atlas',
+    navResearch: 'Investigación',
+    navDirectory: 'Directorio y Búsqueda',
+    foyerEyebrow: 'Santuario 3D Monumental · Once Galerías Ascendentes · 1914–1945',
+    foyerTitle: 'La Rotonda Real de la Gran Guerra',
+    foyerSubtitle:
+      'Cruce el estanque reflectante hacia un anfiteatro iluminado por el óculo, el árbol Baobab memorial, alas arquitectónicas transitables y artefactos 3D forenses.',
+    enterMuseum: 'Entrar al Museo Virtual',
+    startTour: 'Visita Guiada',
+    openExhibition: 'Exposición Destacada',
+    openAtlasWing: 'Ala del Atlas',
+    guidedTour: 'Visita Guiada',
+    mode2d: 'Modo Galería 2D',
+    mode3d: 'Rotonda 3D',
+    horizon: 'Horizonte',
+    spiralWalk: 'Espiral',
+    object360: 'Objeto 360°',
+    overview: 'Panorámica',
+    vrExperience: 'Visor VR',
+    exitVr: 'Salir VR',
+    personalFolio: 'Mi Colección',
+    accessibilityBtn: 'Acceso',
+    forensicTitle: 'Capa de Evidencia Forense',
+    layerAll: 'Todas las Capas',
+    layerOriginal: 'Original Conservado',
+    layerRestored: 'Material Restaurado',
+    layerCgi: 'Desconocido / CGI',
+    evidenceLegendNote:
+      'Las reconstrucciones distinguen visualmente el material original de la restauración y el CGI conjetural.',
+    connectedWorld: 'Mundo Histórico Conectado',
+    audioNarration: 'Escuchar Audioguía',
+    stopNarration: 'Detener Audio',
+    saveToCollection: 'Guardar en Colección',
+    savedInCollection: 'Guardado',
+  },
+  ar: {
+    brandTitle: 'متحف الحرب الكبرى',
+    navMuseum: 'المتحف الافتراضي',
+    navCollections: 'المجموعات',
+    navTimeline: 'الخط الزمني',
+    navAtlas: 'الأطلس',
+    navResearch: 'الأبحاث',
+    navDirectory: 'الفهرس والبحث',
+    foyerEyebrow: 'صرح ثلاثي الأبعاد · إحدى عشرة قاعة صاعدة · ١٩١٤–١٩٤٥',
+    foyerTitle: 'القبة الملكية للحرب الكبرى',
+    foyerSubtitle:
+      'اعبر الحوض العاكس نحو مدرج مضاء بفتحة السماء، وقلب شجرة الباوباب التذكاري، والأجنحة المعمارية المتصلة، والقطع الأثرية ثلاثية الأبعاد.',
+    enterMuseum: 'الدخول إلى المتحف الافتراضي',
+    startTour: 'بدء الجولة الموجهة',
+    openExhibition: 'المعرض الرئيسي',
+    openAtlasWing: 'جناح الأطلس',
+    guidedTour: 'جولة موجهة',
+    mode2d: 'وضع المعرض ثنائي الأبعاد',
+    mode3d: 'القبة ثلاثية الأبعاد',
+    horizon: 'الأفق',
+    spiralWalk: 'الممشى الحلزوني',
+    object360: 'فحص ٣٦٠°',
+    overview: 'نظرة عامة',
+    vrExperience: 'وضع الواقع الافتراضي',
+    exitVr: 'الخروج من VR',
+    personalFolio: 'مجموعتي الخاصة',
+    accessibilityBtn: 'إتاحة',
+    forensicTitle: 'طبقات التوثيق الأثري',
+    layerAll: 'جميع الطبقات',
+    layerOriginal: 'أصل محفوظ',
+    layerRestored: 'مادة مرممة',
+    layerCgi: 'مجهول / محاكاة CGI',
+    evidenceLegendNote:
+      'تميز النماذج بصرياً بين الأجزاء الأصلية الباقية والترميم الحديث والمحاكاة الافتراضية.',
+    connectedWorld: 'العالم التاريخي المتصل',
+    audioNarration: 'استمع للدليل الصوتي',
+    stopNarration: 'إيقاف الصوت',
+    saveToCollection: 'حفظ في مجموعتي',
+    savedInCollection: 'تم الحفظ',
+  },
+} as const;
+
+export type TranslationKey = keyof (typeof DICTIONARY)['en'];
+
+export function translate(language: MuseumLanguage, key: TranslationKey): string {
+  return DICTIONARY[language]?.[key] ?? DICTIONARY.en[key];
+}
+
+export function getTextDirection(language: MuseumLanguage): 'ltr' | 'rtl' {
+  return SUPPORTED_LANGUAGES.find((l) => l.code === language)?.dir ?? 'ltr';
+}

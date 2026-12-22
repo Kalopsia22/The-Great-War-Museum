@@ -1,0 +1,1101 @@
+# MASTER DEVELOPMENT PROMPT
+# THE GREAT WAR ARCHIVE
+## An Immersive Digital Museum of the World Wars (1914–1945)
+
+### 1. PROJECT IDENTITY
+
+**Project Name:** THE GREAT WAR ARCHIVE
+
+**Subtitle:** 1914–1945 | A Century Reshaped by War
+
+**Project Type:** Immersive Digital History Museum, Interactive Historical Atlas, Military History Archive, Documentary Platform and Historical Research Intelligence System.
+
+**Core Philosophy:**
+
+"History is not merely something to read. It is a world to enter, examine, understand, and remember."
+
+### 2. PROJECT VISION
+
+Design and develop a world-class, fully functional digital museum dedicated to the First and Second World Wars (1914–1918 and 1939–1945).
+
+The platform must combine the visual sophistication of an architectural virtual museum, the immersive storytelling of a documentary film, the research depth of a historical archive, the geographical intelligence of an interactive atlas and the analytical capabilities of an AI-powered research platform.
+
+Take inspiration from the UNESCO Virtual Museum of Stolen Cultural Objects, particularly its:
+
+- Immersive architectural environments.
+- Spatial navigation and exhibition design.
+- Cinematic transitions and atmospheric lighting.
+- Interactive 3D object exploration.
+- Digital reconstruction of historical artefacts.
+- AI-assisted visual restoration.
+- Progressive loading of detailed 3D objects.
+- Integration of historical narratives with visual experiences.
+
+However, do not reproduce UNESCO's website or its architectural design. Develop an original visual identity inspired by its ambition, technical sophistication and approach to digital storytelling.
+
+The final product must feel like an international digital museum and historical institution, not a conventional history blog, encyclopedia, military gaming website or news portal.
+
+**Critical requirement:** Build a functioning application with working navigation, reusable components, real data structures, interactive maps, historical timelines, search, object exploration and expandable content architecture. Do not deliver only a static visual concept.
+
+---
+
+# 3. HISTORICAL SCOPE
+
+The museum must cover the period 1914–1945.
+
+Organise its content into two primary historical collections.
+
+### COLLECTION I — THE FIRST WORLD WAR (1914–1918)
+
+Include:
+
+- Origins and causes of the First World War.
+- European alliances and geopolitical tensions.
+- Assassination of Archduke Franz Ferdinand.
+- Mobilisation and declarations of war.
+- Western Front.
+- Eastern Front.
+- Gallipoli Campaign.
+- Italian Front.
+- Balkan Campaigns.
+- Middle Eastern Theatre.
+- African Campaigns.
+- Naval warfare.
+- Trench warfare.
+- Major battles and offensives.
+- Weapons and technological developments.
+- Civilian life and the home front.
+- Russian Revolution.
+- American entry into the war.
+- Armistice of 1918.
+- Treaty of Versailles.
+- Political and social consequences.
+
+Featured historical collections:
+
+- The Battle of the Somme.
+- The Battle of Verdun.
+- Gallipoli.
+- Passchendaele.
+- Tannenberg.
+- The Hundred Days Offensive.
+- The Armistice.
+
+### COLLECTION II — THE SECOND WORLD WAR (1939–1945)
+
+Include:
+
+- Rise of totalitarian regimes.
+- Expansionism and the road to war.
+- Invasion of Poland.
+- Fall of France.
+- Battle of Britain.
+- North African Campaign.
+- Eastern Front.
+- Operation Barbarossa.
+- Battle of Stalingrad.
+- Siege of Leningrad.
+- Italian Campaign.
+- D-Day and Normandy.
+- Battle of the Bulge.
+- Pacific War.
+- Pearl Harbor.
+- Midway.
+- Guadalcanal.
+- Island-hopping campaigns.
+- Strategic bombing.
+- Resistance movements.
+- Occupation and collaboration.
+- The Holocaust and Nazi persecution.
+- Liberation of concentration camps.
+- Surrender of Germany.
+- Atomic bombings and their historical context.
+- Surrender of Japan.
+- Post-war reconstruction and the beginning of the Cold War.
+
+Featured historical collections:
+
+- The Battle of the Atlantic.
+- The Blitz.
+- Stalingrad.
+- D-Day and Normandy.
+- The Holocaust: History and Evidence.
+- The Pacific War.
+- The Liberation of Europe.
+- The Road to Surrender.
+
+Treat atrocities, genocide and civilian suffering with documentary sensitivity. Never glorify warfare, extremist ideology, political violence or military destruction.
+
+---
+
+# 4. VISUAL IDENTITY AND ART DIRECTION
+
+Develop an original visual identity inspired by cinematic historical documentaries, archival photography collections, monumental museums and premium digital exhibitions.
+
+### Colour palette
+
+Use the following design system:
+
+- Background: #11110F
+- Secondary background: #191A18
+- Elevated surfaces: #22211D
+- Primary text: #E7DECB
+- Secondary text: #CFC1A6
+- Muted text: #77766F
+- Military olive: #68705A
+- Antique gold: #A18A5C
+- Historical crimson: #713C3B
+- Slate blue: #566875
+
+Use dark cinematic backgrounds for immersive sections and parchment-inspired surfaces for historical documents, timelines and research-oriented sections.
+
+### Typography
+
+Use:
+
+- Newsreader for editorial headlines and historical narratives.
+- Source Sans 3 for body text, navigation and interface elements.
+- IBM Plex Mono for dates, military identifiers, coordinates and metadata.
+
+Typography must communicate historical seriousness, editorial sophistication and readability.
+
+### Visual principles
+
+1. Avoid generic website templates.
+2. Avoid excessive rounded cards and identical card grids.
+3. Use large historical photographs and cinematic imagery.
+4. Incorporate subtle grain, archival textures and restrained motion.
+5. Use elegant transitions between historical periods.
+6. Keep navigation intuitive and consistent.
+7. Provide pause controls and reduced-motion support.
+8. Never autoplay audio.
+9. Ensure accessibility and responsive behaviour.
+10. Avoid decorative military imagery that glorifies warfare.
+
+Every photograph, reconstruction, document and visualisation must have a clear contextual purpose.
+
+---
+
+# 5. HOMEPAGE — THE GRAND ENTRY EXPERIENCE
+
+The homepage must create the impression of entering an extraordinary digital historical institution.
+
+### Opening experience
+
+Develop a cinematic introductory section.
+
+Visual direction:
+
+- A monumental dark architectural environment.
+- A subtle silhouette of a battlefield, historical landscape or archival exhibition.
+- Slowly revealed historical photographs and documentary details.
+- Atmospheric lighting.
+- Restrained animation and cinematic transitions.
+- Large editorial typography.
+
+Display:
+
+THE GREAT WAR ARCHIVE
+
+1914–1945 | A CENTURY RESHAPED BY WAR
+
+"Explore the events, people, decisions, technologies, and human experiences that transformed the modern world."
+
+Primary actions:
+
+- ENTER THE ARCHIVE
+- EXPLORE THE TIMELINE
+- OPEN THE INTERACTIVE ATLAS
+
+The introductory animation must be optional and skippable.
+
+### Homepage sections
+
+1. Cinematic hero.
+2. The two World Wars.
+3. Interactive historical timeline preview.
+4. Featured battles and campaigns.
+5. Interactive world map preview.
+6. Historical artefacts and documents.
+7. People who shaped the wars.
+8. Life during wartime.
+9. Documentary and simulation films.
+10. Historical photographs.
+11. Aftermath and historical consequences.
+12. Research and sources.
+
+Each section should have its own visual treatment rather than repeating the same card layout.
+
+---
+
+# 6. IMMERSIVE VIRTUAL MUSEUM
+
+This is one of the most important components of the project.
+
+Create an optional immersive 3D museum environment inspired by the spatial storytelling principles of the UNESCO Virtual Museum.
+
+The museum should function as a digital exhibition space with different historical galleries.
+
+### Architectural direction
+
+Create an original architectural environment inspired by:
+
+- Monumental historical museums.
+- Underground archival spaces.
+- Military command rooms.
+- Documentary exhibition halls.
+- Memorial architecture.
+- Industrial and wartime environments.
+
+Use restrained lighting, atmospheric shadows, subtle environmental animation and carefully composed exhibition spaces.
+
+Do not turn the museum into a video game.
+
+### Museum galleries
+
+Create the following exhibition environments:
+
+1. The World Before War — 1914.
+2. The Great War — 1914–1918.
+3. Between Two Wars — 1919–1938.
+4. The Second World War — 1939–1945.
+5. The Eastern Front.
+6. The Western Front.
+7. The War at Sea.
+8. The War in the Air.
+9. Life on the Home Front.
+10. The Human Cost of War.
+11. The Road to Peace.
+
+### Interactive object exploration
+
+Allow visitors to approach and inspect selected historical artefacts.
+
+Possible objects:
+
+- Military uniforms.
+- Helmets.
+- Medals.
+- Historical weapons.
+- Military equipment.
+- Maps.
+- Letters.
+- Personal belongings.
+- Propaganda posters.
+- Historical photographs.
+- Documents and newspapers.
+
+Each object must have an individual detail experience containing:
+
+- Object name.
+- Historical period.
+- Country or origin.
+- Associated person or organisation, where established.
+- Material and dimensions, where documented.
+- Historical significance.
+- Original location, where documented.
+- Provenance.
+- Archival reference.
+- Image or 3D representation.
+- Source citations.
+- Reconstruction status.
+
+Allow visitors to rotate, zoom and inspect supported 3D objects.
+
+Use progressive asset loading and optimised models.
+
+Where 3D models are unavailable, provide high-quality photographs and an elegant 2D examination interface.
+
+### Museum navigation
+
+Provide two navigation modes:
+
+1. Immersive exploration mode.
+2. Conventional gallery navigation.
+
+Visitors must never be forced to use 3D navigation to access historical information.
+
+---
+
+# 7. INTERACTIVE HISTORICAL ATLAS
+
+Develop a sophisticated geographical intelligence system using MapLibre GL JS.
+
+This must be one of the platform's central features.
+
+### Geographic coverage
+
+Cover Europe, North Africa, the Middle East, Asia, the Pacific and other relevant theatres of both World Wars.
+
+### Map functionality
+
+Allow users to:
+
+- Zoom and pan.
+- Select historical dates.
+- Change geographical layers.
+- Explore battles and campaigns.
+- Display military fronts.
+- Examine territorial changes.
+- View major offensives.
+- Follow documented campaign movements.
+- Explore naval and aerial campaign locations.
+- Filter by country, theatre, year and military branch.
+- Open historical events directly from map markers.
+
+### Historical date control
+
+Include a date slider covering:
+
+1914–1945.
+
+When the date changes, the map should update to display the corresponding historically documented information.
+
+Support:
+
+- Frontline changes.
+- Territorial control.
+- Major battle locations.
+- Campaign routes.
+- Military occupation.
+- Important political developments.
+
+### Historical accuracy
+
+Do not invent territorial boundaries, battle positions, military routes or dates.
+
+Use authoritative historical sources and distinguish between:
+
+- Documented boundaries.
+- Approximate boundaries.
+- Disputed territorial claims.
+- Reconstructed movements.
+- Uncertain historical information.
+
+Where evidence is incomplete, communicate uncertainty visually and in accompanying notes.
+
+### Map layers
+
+Create toggleable layers:
+
+- Political boundaries.
+- Historical territories.
+- Frontlines.
+- Battle locations.
+- Campaign routes.
+- Naval engagements.
+- Aerial campaigns.
+- Occupation zones.
+- Resistance movements.
+- Historical infrastructure.
+
+Every layer must have a legend and explanatory notes.
+
+---
+
+# 8. INTERACTIVE HISTORICAL TIMELINE
+
+Develop a multi-level historical timeline.
+
+### Timeline hierarchy
+
+Level 1: Entire period, 1914–1945.
+
+Level 2: Individual years.
+
+Level 3: Months and significant events.
+
+Level 4: Battle and campaign sequences.
+
+Level 5: Individual historical events.
+
+### Features
+
+- Horizontal and vertical timeline modes.
+- Zoomable historical periods.
+- Event markers.
+- Search and filtering.
+- Event categories.
+- Country and theatre filters.
+- Historical photographs.
+- Links to battles, people and documents.
+- Deep links to individual events.
+
+Each event must include:
+
+- Date or documented date range.
+- Event title.
+- Location.
+- Historical context.
+- Key participants.
+- Significance.
+- Supporting evidence.
+- Related events.
+
+Allow visitors to move from a timeline event directly to its corresponding geographical location and archival records.
+
+---
+
+# 9. BATTLES AND MILITARY CAMPAIGNS
+
+Create a comprehensive battle and campaign database.
+
+Each battle should have a dedicated editorial page.
+
+### Battle page structure
+
+1. Cinematic title section.
+2. Historical overview.
+3. Causes and strategic context.
+4. Geographic location.
+5. Interactive battlefield map.
+6. Chronological sequence of events.
+7. Participating nations and formations.
+8. Commanders and important personnel.
+9. Military strategy and operational context.
+10. Weapons and technologies involved.
+11. Photographic archive.
+12. Historical documents.
+13. Human experiences and civilian impact.
+14. Outcomes and consequences.
+15. Casualty information with definitions and sources.
+16. Bibliography and references.
+17. Related battles and campaigns.
+
+### Campaign reconstruction
+
+Create optional visual reconstructions that explain historical developments through maps, animations and documentary narration.
+
+These must be evidence-based visual explanations rather than fictional battle simulations.
+
+Clearly identify artistic interpretations and reconstructed material.
+
+---
+
+# 10. PEOPLE AND HISTORICAL BIOGRAPHIES
+
+Build an extensive database of historical individuals.
+
+Categories:
+
+- Political leaders.
+- Military commanders.
+- Soldiers.
+- Resistance members.
+- Diplomats.
+- Scientists and engineers.
+- Journalists and photographers.
+- Civilians.
+- Survivors and witnesses.
+
+Each profile should contain:
+
+- Full name.
+- Birth and death dates, where established.
+- Nationality or historical affiliation, where relevant.
+- Historical role.
+- Biography.
+- Major decisions and actions.
+- Associated events.
+- Photographs.
+- Documents and archival references.
+- Related people.
+- Historical significance.
+
+Create links between individuals, battles, events, locations and documents.
+
+Do not present contested historical interpretations as undisputed facts.
+
+---
+
+# 11. WEAPONS AND TECHNOLOGY
+
+Create a historical technology exhibition covering the evolution of military technology during 1914–1945.
+
+Categories:
+
+- Infantry equipment.
+- Artillery.
+- Armoured vehicles.
+- Tanks.
+- Aircraft.
+- Naval vessels.
+- Submarines.
+- Communication systems.
+- Radar.
+- Cryptography.
+- Logistics.
+- Medical technology.
+- Military engineering.
+
+For every artefact, provide historical context, technical information where documented, development history, operational role and historical consequences.
+
+Use 3D visualisations where suitable.
+
+The purpose is historical and educational documentation, not operational instruction.
+
+---
+
+# 12. LIFE DURING WAR
+
+Develop a dedicated section examining the experiences of ordinary people.
+
+Topics:
+
+- Trench life.
+- Civilian displacement.
+- Rationing.
+- Refugees.
+- Medical care.
+- Wartime industry.
+- Women and wartime labour.
+- Children during war.
+- Propaganda and censorship.
+- Resistance and occupation.
+- Prisoners of war.
+- Social and economic transformation.
+- Post-war displacement.
+
+Prioritise individual experiences, primary-source testimony, letters, diaries and photographs.
+
+Treat the Holocaust, genocide, war crimes and other atrocities with particular care, historical accuracy and clear source attribution.
+
+---
+
+# 13. DOCUMENTS AND PHOTOGRAPHIC ARCHIVE
+
+Develop a searchable archival repository.
+
+Include:
+
+- Historical photographs.
+- Military documents.
+- Letters and diaries.
+- Government records.
+- Newspaper extracts.
+- Maps.
+- Official reports.
+- Personal testimonies.
+- Posters and publications.
+- Historical film footage.
+
+Every archival record should contain:
+
+- Title.
+- Date.
+- Creator or originating institution.
+- Description.
+- Historical context.
+- Original source.
+- Repository or collection.
+- Rights and licensing information.
+- Restoration or colourisation status.
+- Related events and people.
+
+Implement advanced filtering and full-text search wherever digitised text is available.
+
+Never fabricate historical documents, photographs or quotations.
+
+---
+
+# 14. SIMULATION FILMS AND DOCUMENTARY EXPERIENCES
+
+Develop a dedicated cinematic media section.
+
+Potential documentary experiences:
+
+- The Western Front, 1914–1918.
+- The Battle of Verdun.
+- The Somme.
+- The Battle of Britain.
+- Operation Barbarossa.
+- Stalingrad.
+- D-Day.
+- The Battle of the Atlantic.
+- The Pacific War.
+- The Fall of Berlin.
+
+Use:
+
+- Historical photographs.
+- Archival footage.
+- Animated maps.
+- Documented campaign movements.
+- Environmental reconstructions.
+- Narration.
+- Sound design.
+
+Clearly label any CGI, reconstructed footage, AI-generated illustrations or artistic interpretations.
+
+No autoplay audio.
+
+Include subtitles, transcripts and playback controls.
+
+---
+
+# 15. AFTERMATH AND HISTORICAL LEGACY
+
+Create an extensive section dedicated to understanding the consequences of the World Wars.
+
+Include:
+
+- Political transformation.
+- Economic devastation.
+- Territorial changes.
+- Treaty settlements.
+- Population displacement.
+- War crimes trials.
+- Reconstruction.
+- United Nations formation.
+- Decolonisation.
+- Cold War beginnings.
+- Social transformation.
+- Historical memory and remembrance.
+
+Explain how the two World Wars reshaped the modern international system.
+
+---
+
+# 16. AI-POWERED HISTORICAL RESEARCH ASSISTANT
+
+Build an AI research assistant integrated into the archive.
+
+The assistant should help visitors discover historical information through natural-language queries.
+
+Examples:
+
+- What caused the Battle of Verdun?
+- How did the Eastern Front evolve between 1941 and 1943?
+- Compare the Battle of the Somme and Passchendaele.
+- Which historical documents describe the evacuation of Dunkirk?
+- Show the events associated with the Normandy landings.
+- What changed in European territorial boundaries after 1918?
+
+### Technical requirements
+
+Use:
+
+- Large language models.
+- Retrieval-Augmented Generation (RAG).
+- Vector search.
+- PostgreSQL and pgvector.
+- Historical knowledge graph.
+- Metadata filtering.
+- Source-grounded responses.
+
+### Research assistant requirements
+
+1. Answer using the archive's verified sources.
+2. Provide citations for historical claims.
+3. Link answers to relevant archival records.
+4. Distinguish established facts from disputed interpretations.
+5. Identify missing or uncertain information.
+6. Never fabricate sources or quotations.
+7. Allow users to inspect the underlying evidence.
+8. Provide related people, events, documents and maps.
+
+The assistant must behave like a historical research librarian, not an unrestricted conversational chatbot.
+
+---
+
+# 17. HISTORICAL KNOWLEDGE GRAPH
+
+Create an interconnected historical database.
+
+Core entities:
+
+- Events.
+- Battles.
+- Campaigns.
+- People.
+- Countries.
+- Military units.
+- Locations.
+- Documents.
+- Photographs.
+- Artefacts.
+- Technologies.
+- Sources.
+
+Example relationships:
+
+- Person participated in Battle.
+- Battle occurred at Location.
+- Campaign includes Battle.
+- Event involved Country.
+- Document describes Event.
+- Photograph depicts Location.
+- Artefact belonged to Person.
+- Military Unit participated in Campaign.
+
+This should allow visitors and researchers to discover connections between otherwise separate historical records.
+
+---
+
+# 18. RESEARCH AND SOURCE GOVERNANCE
+
+Historical credibility is a non-negotiable requirement.
+
+Use authoritative sources such as:
+
+- Imperial War Museums.
+- The National Archives (UK).
+- United States National Archives.
+- Library of Congress.
+- Bundesarchiv.
+- Australian War Memorial.
+- Canadian War Museum.
+- United States Holocaust Memorial Museum.
+- Yad Vashem.
+- International Committee of the Red Cross.
+- Europeana.
+- National and regional archival institutions.
+- Established academic publications.
+
+Use primary sources wherever possible.
+
+### Source management
+
+Every significant historical claim should be traceable to its source.
+
+Maintain:
+
+- Source identifiers.
+- URLs or archival references.
+- Publication information.
+- Document dates.
+- Access dates where relevant.
+- Rights information.
+- Confidence and verification status.
+
+Distinguish between:
+
+- Original archival photographs.
+- Restored photographs.
+- Colourised photographs.
+- Contemporary photographs.
+- Historical reconstructions.
+- CGI visualisations.
+- AI-generated illustrations.
+
+Never present AI-generated historical imagery as authentic archival evidence.
+
+---
+
+# 19. WEBSITE NAVIGATION
+
+Create a persistent and elegant navigation system.
+
+Primary navigation:
+
+1. Home.
+2. First World War.
+3. Second World War.
+4. Timeline.
+5. Interactive Atlas.
+6. Battles and Campaigns.
+7. People.
+8. Weapons and Technology.
+9. Life During War.
+10. Documents and Photographs.
+11. Virtual Museum.
+12. Simulation Films.
+13. Aftermath.
+14. Research and Sources.
+15. About.
+
+Include a global search function.
+
+Use contextual navigation within individual collections and historical records.
+
+The navigation should support direct URLs and browser back/forward functionality.
+
+---
+
+# 20. TECHNICAL ARCHITECTURE
+
+Use a modern, modular and scalable full-stack architecture.
+
+### Frontend
+
+- Next.js.
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Framer Motion or GSAP.
+
+### 3D and visualisation
+
+- Three.js.
+- React Three Fiber.
+- Blender for 3D asset creation.
+- GLTF/GLB for optimised 3D models.
+- WebGL for browser-based rendering.
+
+### Interactive maps
+
+- MapLibre GL JS.
+- PostGIS.
+- GeoJSON.
+- Historical map layers and geospatial datasets.
+
+### Backend
+
+- Python.
+- FastAPI.
+- REST APIs.
+- Modular service architecture.
+
+### Database
+
+- PostgreSQL.
+- PostGIS.
+- pgvector.
+- Object storage for archival media.
+
+### Search and AI
+
+- OpenSearch or equivalent search engine.
+- LLM integration.
+- Retrieval-Augmented Generation.
+- Embedding models.
+- Historical knowledge graph.
+- Source verification and citation pipeline.
+
+### Deployment and infrastructure
+
+- Cloud hosting.
+- CDN.
+- Object storage.
+- Image optimisation.
+- Database backups.
+- Authentication for editorial administrators.
+- Logging and monitoring.
+
+The application must support modular development, future database expansion and integration with additional archival collections.
+
+---
+
+# 21. CONTENT MANAGEMENT SYSTEM
+
+Develop an administrative interface for managing historical content.
+
+Administrators should be able to:
+
+- Create and edit historical events.
+- Add battles and campaigns.
+- Manage biographies.
+- Upload photographs and documents.
+- Add source references.
+- Manage 3D objects.
+- Update map layers.
+- Publish timelines.
+- Manage exhibitions.
+- Review AI-generated content.
+- Approve historical reconstructions.
+
+Include publication statuses:
+
+- Draft.
+- Under Research.
+- Under Review.
+- Verified.
+- Published.
+
+No AI-generated historical content should be published automatically without editorial review.
+
+---
+
+# 22. PERFORMANCE AND ACCESSIBILITY
+
+The website must be visually ambitious without becoming unnecessarily resource-intensive.
+
+Requirements:
+
+- Responsive desktop, tablet and mobile layouts.
+- Lazy loading.
+- Progressive 3D asset loading.
+- Optimised image formats.
+- CDN delivery.
+- Reduced-motion support.
+- Keyboard navigation.
+- Screen-reader support.
+- Accessible colour contrast.
+- Captions and transcripts.
+- Optional lightweight 2D experience.
+- Graceful fallback when WebGL is unavailable.
+- No forced autoplay.
+- Clear loading and error states.
+
+The research archive must remain usable even on low-performance devices and slower internet connections.
+
+---
+
+# 23. DEVELOPMENT PHASES
+
+Do not attempt to implement every feature simultaneously.
+
+Build the project incrementally.
+
+### PHASE 1 — FOUNDATION
+
+- Establish design system.
+- Build homepage.
+- Implement navigation.
+- Create the two World War collections.
+- Develop reusable layouts.
+- Establish database schema.
+- Build historical event records.
+- Add initial verified content.
+
+### PHASE 2 — HISTORICAL ARCHIVE
+
+- Develop battles and campaigns.
+- Create biographies.
+- Build document and photograph repository.
+- Implement historical search.
+- Add source management.
+- Implement detailed event pages.
+
+### PHASE 3 — INTERACTIVE INTELLIGENCE
+
+- Build historical timeline.
+- Develop interactive atlas.
+- Implement date-based map filtering.
+- Add geographical layers.
+- Connect battles, people and events.
+- Develop historical knowledge graph.
+
+### PHASE 4 — IMMERSIVE MUSEUM
+
+- Develop the virtual exhibition environment.
+- Integrate 3D models.
+- Build object exploration.
+- Add spatial navigation.
+- Implement progressive asset loading.
+- Develop alternative 2D gallery experiences.
+
+### PHASE 5 — DOCUMENTARY AND SIMULATION
+
+- Build simulation film interface.
+- Add animated campaign visualisations.
+- Integrate archival media.
+- Develop guided historical exhibitions.
+
+### PHASE 6 — AI RESEARCH PLATFORM
+
+- Implement document ingestion.
+- Build embeddings and retrieval.
+- Integrate RAG.
+- Develop research assistant.
+- Add source citations.
+- Implement human editorial review.
+
+### PHASE 7 — OPTIMISATION AND PUBLICATION
+
+- Performance testing.
+- Accessibility testing.
+- Historical content verification.
+- Responsive testing.
+- Security testing.
+- SEO.
+- Production deployment.
+
+---
+
+# 24. FUNCTIONAL REQUIREMENTS AND QUALITY CONTROL
+
+The following are mandatory acceptance criteria.
+
+1. Every primary navigation item must lead to a functioning page.
+2. All buttons and links must perform their stated actions.
+3. Historical records must use structured data rather than hardcoded repeated content.
+4. Timeline filters must work.
+5. Map filters must work.
+6. Historical date changes must update the relevant geographical information.
+7. Search must return relevant records.
+8. Individual events must link to associated battles, people and sources.
+9. 3D objects must support appropriate interactions.
+10. The museum must provide a usable alternative when 3D rendering is unavailable.
+11. Every historical record must support source attribution.
+12. No fabricated historical information.
+13. No placeholder links or non-functional controls in the production-ready application.
+14. Responsive layouts must work across supported devices.
+15. The application must handle loading, empty and error states.
+16. The system must support future content expansion without redesigning the entire application.
+
+Use realistic initial historical data, but distinguish sample content from verified production records.
+
+Do not fabricate archival references, photographs, military movements, casualty statistics or quotations.
+
+---
+
+# 25. FINAL DESIGN DIRECTION
+
+The final product should combine the following qualities:
+
+**UNESCO Virtual Museum**
+- Immersive spatial architecture.
+- Digital exhibition experiences.
+- Interactive 3D objects.
+- Cinematic environments.
+- AI-assisted reconstruction.
+
+**International Historical Museum**
+- Scholarly research.
+- Curated collections.
+- Archival photographs.
+- Historical documentation.
+- Educational exhibitions.
+
+**Interactive Historical Atlas**
+- Geographical intelligence.
+- Date-based exploration.
+- Historical frontlines.
+- Campaign visualisation.
+- Territorial developments.
+
+**AI Research Intelligence Platform**
+- Historical knowledge graph.
+- RAG-based research.
+- Intelligent search.
+- Source-grounded answers.
+- Historical data analysis.
+
+The experience should be visually memorable, intellectually rigorous, historically responsible and technically extensible.
+
+### FINAL INSTRUCTION TO THE DEVELOPMENT AI
+
+Do not build a generic history website.
+
+Do not limit the result to a landing page.
+
+Do not create a collection of disconnected static sections.
+
+Think like an interdisciplinary team consisting of:
+
+- A museum architect.
+- A digital experience designer.
+- A documentary filmmaker.
+- A military historian.
+- An archival researcher.
+- A geospatial data specialist.
+- A 3D technical artist.
+- An AI engineer.
+- A senior full-stack software architect.
+
+Build an actual digital institution.
+
+Every visual element must serve a historical, educational or navigational purpose.
+
+Every interaction must provide meaningful functionality.
+
+Every historical claim must have a verifiable basis.
+
+Every major component must be designed for future expansion.
+
+**THE GREAT WAR ARCHIVE**
+
+*1914–1945 | A Century Reshaped by War.*
+
+"To explore the past is to understand the world we inherited. To preserve its memory is to ensure that it is never forgotten."
